@@ -4,7 +4,7 @@
 
 **Budget and Planner: a private, single-file replacement for Monarch and Actual Budget**
 
-![Version](https://img.shields.io/badge/version-2026--11--25%20mk3-15803D)
+![Version](https://img.shields.io/badge/version-2026--12--01-15803D)
 ![Single file](https://img.shields.io/badge/single%20file-HTML-0B3D2E)
 ![No account needed](https://img.shields.io/badge/no%20sign--up-required-334155)
 ![PageVault ready](https://img.shields.io/badge/PageVault-ready-2563eb)
@@ -42,7 +42,7 @@ It can bring in your history from **Actual Budget**, and export a file Actual ca
 | | |
 |---|---|
 | **Retirement** | Projects your savings to retirement age and tells you whether you're on track, and roughly how much more to invest if you're not. |
-| **Groceries** | A monthly shopping list built from the meals you make. Add what you buy (pack size and price) and each meal's ingredients, recipe and how often you eat it (meals for guests included); it works out how much of each item you need a month, how many packs to buy, and what it all costs a month, week and day. Change a price and everything updates. Set a grocery budget, see if you're over or under, and copy the total into your budget category in one tap. Plans can be shared as a file, and the shopping list exported as a spreadsheet (.csv). |
+| **Groceries** | A monthly shopping list built from the meals you make. Add what you buy (pack size and price) and each meal's ingredients and how often you eat it (meals for guests included); it works out how much of each item you need a month, how many packs to buy, and what it all costs a month, week and day. Change a price and everything updates. Set a grocery budget, see if you're over or under, and copy the total into your budget category in one tap. Plans can be shared as a file, and the shopping list exported as a spreadsheet (.csv). |
 | **Future pay** | Plans upcoming paychecks and take-home pay for any US state (federal W-4, state income tax, paid leave, local tax, any retirement plan), and can feed expected income into the budget. Projects your pay all the way to the year you retire and averages your last 5 years for the Retirement calculator. |
 | **Tax refund** | Estimates your federal and state refund (or what you'd owe) for this year and the next two. Each paycheck comes from Future pay, adding up what's withheld, and the tax you'd owe is worked out on the year's total. Enter your latest paystub's year-to-date totals, another job's pay, other income, deductions and credits to make it closer. It also suggests W-4 or W-4MN changes that would bring the refund near $0. You can type in new brackets, standard deductions, filing status or state when they change. |
 
@@ -119,16 +119,16 @@ It's an estimate to plan with, not tax advice. It leaves out credits you haven't
 **Planning → Groceries** turns the meals you eat into a monthly shopping list and a grocery budget. It works for any store and any diet; nothing is built in except an example plan you can load to see how it works.
 
 1. **Add what you buy.** For each item, enter what a pack is (a bag, a 12-pack…), how much is in it and what it's measured in (6.5 lb, 12 each, 135 tbsp…), and the price. Use **Extra a month** for things you use but don't cook with, like coffee or snacks.
-2. **Add your meals.** Pick the items one serving uses and how much of each, how many times a month you eat it (shortcuts for every day, workdays, weekends or once a week), and the steps to make it. Calories and protein a serving are optional; fill them in and the page shows what you eat in a day.
+2. **Add your meals.** Pick the items one serving uses and how much of each, and how many times a month you eat it (shortcuts for every day, workdays, weekends or once a week).
 3. **Read the list.** For every item you see how much you need a month, how many packs that is and how many to buy, or how long one pack lasts for things like rice and oil. Totals show the cost a month, a week and a day.
 4. **Keep prices current.** Type a new price straight into the list after a shopping trip and every total updates.
 5. **Fit it in your budget.** Enter a monthly grocery budget to see if you're over or under. Pick your groceries category and add anything else paid from it each month (toilet paper, cleaning supplies). Turn on **Fill in this category's budget from this plan** and choose the month it starts: the category's budget becomes the grocery total plus what you added, and it follows along whenever you change a price or meal. Months before that keep their own budget, and turning it off keeps the last amount. The Budget page marks the category **from Groceries**.
 
-**This week.** A week plan at the top of the page shows what to make each day, from Monday to Sunday. It's built from how often each meal is planned, so two snacks planned 15 times a month each alternate. **Next up** shows the meal to eat next for the time of day, today's meals that are done fade out, and a day with a step that starts with its name (like "Sunday batch cook") is marked as a prep day. Tap a meal to see its recipe or swap it for another meal at the same time of day. Swaps are kept for that day of the week, and **Undo my swaps** goes back to the automatic plan.
+**Recipes and your week's meals live in A Better Health Tracker.** The recipe steps, calories and protein, and the This week plan of what to make each day moved to [A Better Health Tracker](https://github.com/SeanwithanAI/A-Better-Food-Tracker) on 2026-12-01, next to your food diary, where a planned meal logs in one tap. Here each meal is what it uses and how often, which is all the shopping list and budget need. To bring an existing plan over, import your ledger backup or a plan file (**Import / export → Download plan**) in the Health Tracker.
 
-**Meals for guests.** Tick **For guests** on a meal (pizza or snacks for when people come over) and its cost counts in your groceries but not in your own calories and protein.
+**Meals for guests.** Tick **For guests** on a meal (pizza or snacks for when people come over) and its cost counts in your groceries; the Health Tracker leaves it out of your own week.
 
-**Recipes.** Tap any meal to see its ingredients for one serving and the steps, numbered. **Edit meal** changes them.
+**What a meal costs.** Tap any meal to see its ingredients for one serving and what it costs a serving and a month. **Edit meal** changes them. The **A meal** total shows the average cost of a meal across your plan.
 
 **Sharing a plan.** **Import / export** downloads your plan as a file someone else can import (add it to their plan, or replace theirs), or the shopping list as a .csv for a spreadsheet. Your plan is also saved with the rest of your ledger and included in every backup.
 
@@ -182,7 +182,7 @@ PageVault watches this repository and installs new versions automatically (or wi
 
 ## Versioning
 
-Only the newest release is kept in the repo: `A_Better_Ledger_2026-11-25_mk4_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
+Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-01_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
 
 Releases are named with their date. The first release of a day is just the date; later releases that same day add `mk1`, `mk2`, `mk3`… (the count starts over each day). The version is also shown inside the app.
 
@@ -192,6 +192,7 @@ Every release so far, newest first. Older releases are listed for reference; onl
 
 | Version | Notes |
 |---|---|
+| **2026-12-01** | **Recipes and the week plan moved to A Better Health Tracker.** The Groceries page keeps the shopping list, prices, budget and each meal's ingredients and times a month, so your grocery budget still works itself out. Recipe steps, calories and protein, and the **This week** plan now live in A Better Health Tracker, next to the food diary; it imports them from a ledger backup or a plan file. Plan files still include anything an older plan had. New **A meal** total: the average cost of a meal. |
 | **2026-11-25 mk4** | **Backup reminders on phones.** The 7-day backup reminder is now checked again whenever the app comes back on screen, and every hour while it stays open. A tracker added to a phone's Home Screen is usually resumed instead of reloaded, so before this the reminder could be missed for weeks. **Remind me tomorrow** now ends the next day even if the app was never closed. |
 | **2026-11-25 mk3** | **Itemized deductions in Tax refund.** Enter your mortgage interest, property taxes, donations, medical costs and overtime pay, and each year the estimate uses whichever is bigger, itemizing or the standard deduction, for federal and your state separately. Federal includes your state income tax and property taxes under the SALT cap, the 2026 donation rules and the overtime deduction; Minnesota itemizing leaves out state income tax and gives non-itemizers its donations subtraction. Also adds state tax credits and moves IRA, HSA and student loan interest to **Other adjustments**, which lower both federal and state income. |
 | **2026-11-25 mk2** | **Match your paystub, and residency.** Future pay's **Paycheck details** has a new **Match your paystub** section: type in the federal, state, Social Security, Medicare and paid-leave amounts from a regular paycheck and each tax is adjusted to match, as a percentage so it stays matched as your pay changes. Take-home pay, expected income on the Budget page and the tax refund all use the matched amounts. In **Tax refund → Tax rules** you can now say whether you lived in the state all year, part of the year or not at all; part-year residents and nonresidents pay the state's tax on the share of income earned there. |
