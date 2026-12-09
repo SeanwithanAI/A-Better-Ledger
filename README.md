@@ -4,7 +4,7 @@
 
 **Budget and Planner: a private, single-file replacement for Monarch and Actual Budget**
 
-![Version](https://img.shields.io/badge/version-2026--12--01-15803D)
+![Version](https://img.shields.io/badge/version-2026--12--09-15803D)
 ![Single file](https://img.shields.io/badge/single%20file-HTML-0B3D2E)
 ![No account needed](https://img.shields.io/badge/no%20sign--up-required-334155)
 ![PageVault ready](https://img.shields.io/badge/PageVault-ready-2563eb)
@@ -68,6 +68,8 @@ Future pay shows how your salary moves through your employer's pay ranges, and w
 
 | Setting | What you can enter |
 |---|---|
+| **Performance ratings** | Turn on **My raise depends on a performance rating** under the pay ranges and enter your employer's chart: the raise % for each rating in each stage (Exceptional, Achiever, Fully Successful, Area of Improvement and Unsatisfactory to start; rename, add or remove ratings). Pick the rating you usually get, and change it for any year's raise in the raise table. Each raise then uses the rate for your stage and that year's rating. |
+| **Paydays** | Under **Your pay**: one of your paydays (every 2 weeks or weekly), the two days of the month (twice a month) or the day (monthly), and whether a payday on a weekend or bank holiday is paid that day, the business day before or the business day after. The next four paydays are shown. |
 | **Match your paystub** | Type in the taxes from a regular paycheck (federal, state, Social Security, Medicare, paid leave) and each one is adjusted to match. The adjustment is kept as a percentage, so it stays matched as your pay changes, and it flows into expected income on the Budget page and the tax refund estimate. **Stop matching** goes back to the calculated amounts. |
 | **Federal (W-4)** | Filing status (Single, Married filing jointly, Head of household), the Step 2 "two jobs" box, Step 3 dependent credits, Step 4(a) other income, Step 4(b) deductions and Step 4(c) extra withholding. |
 | **Social Security and Medicare** | Social Security stops at the yearly wage limit ($184,500 in 2026), and the extra 0.9% Medicare starts above $200,000. A switch turns off Social Security for jobs that don't pay into it (some teachers, police, firefighters and government jobs). |
@@ -182,7 +184,7 @@ PageVault watches this repository and installs new versions automatically (or wi
 
 ## Versioning
 
-Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-01_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
+Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-09_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
 
 Releases are named with their date. The first release of a day is just the date; later releases that same day add `mk1`, `mk2`, `mk3`… (the count starts over each day). The version is also shown inside the app.
 
@@ -192,6 +194,7 @@ Every release so far, newest first. Older releases are listed for reference; onl
 
 | Version | Notes |
 |---|---|
+| **2026-12-09** | **Raises by performance rating, and payday settings.** Future pay can now base each raise on a performance rating: enter the raise % for every rating and stage from your employer's chart, pick the rating you usually get, and choose a different rating for any year right in the raise table. The next-raise summary names the rating, and the ranges card shows the range of raises by rating. **Your pay** also gets payday settings: one of your paydays (it shows the weekday), any two days of the month for twice-a-month pay or the day for monthly pay, a choice for paydays on weekends and bank holidays, and the next four paydays. Expected income, take-home and the tax refund follow these dates. |
 | **2026-12-01** | **Recipes and the week plan moved to A Better Health Tracker.** The Groceries page keeps the shopping list, prices, budget and each meal's ingredients and times a month, so your grocery budget still works itself out. Recipe steps, calories and protein, and the **This week** plan now live in A Better Health Tracker, next to the food diary; it imports them from a ledger backup or a plan file. Plan files still include anything an older plan had. New **A meal** total: the average cost of a meal. |
 | **2026-11-25 mk4** | **Backup reminders on phones.** The 7-day backup reminder is now checked again whenever the app comes back on screen, and every hour while it stays open. A tracker added to a phone's Home Screen is usually resumed instead of reloaded, so before this the reminder could be missed for weeks. **Remind me tomorrow** now ends the next day even if the app was never closed. |
 | **2026-11-25 mk3** | **Itemized deductions in Tax refund.** Enter your mortgage interest, property taxes, donations, medical costs and overtime pay, and each year the estimate uses whichever is bigger, itemizing or the standard deduction, for federal and your state separately. Federal includes your state income tax and property taxes under the SALT cap, the 2026 donation rules and the overtime deduction; Minnesota itemizing leaves out state income tax and gives non-itemizers its donations subtraction. Also adds state tax credits and moves IRA, HSA and student loan interest to **Other adjustments**, which lower both federal and state income. |
