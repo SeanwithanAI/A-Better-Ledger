@@ -34,7 +34,9 @@ It can bring in your history from **Actual Budget**, and export a file Actual ca
 | **Transactions** | Every transaction in one list, with categories, notes and attachments (receipts, PDFs, photos). **Split** one purchase across categories ($50 at a store: $20 movies, $30 groceries); it still counts as one charge when checking against your bank, including ones bank sync added for you. |
 | **Cash flow** | Money in against money out, month by month. |
 | **Spending** | Spending by category or group for the year, with monthly trends and a year-over-year comparison. |
-| **Budget** | Monthly amounts per category, grouped (Bills, Everyday…). Fill empty months from your 3-month average, and save up for irregular bills. |
+| **Budget** | Monthly amounts per category, grouped (Bills, Everyday…). Save up for irregular bills. |
+| **Within your means** | A counter on the Budget page measures your budget against 50/30/20 (needs, wants, savings) of your take-home pay, says if you're over your means or saving too little, and lets you edit the percentages and what each category counts as. |
+| **Auto-budget** | Builds a budget from your last 3, 6 or 12 months of spending with a minimum savings rate (20% to start). Needs and bills are kept and wants are trimmed to fit. If your history isn't typical, base it on just the selected month or the amounts you've already budgeted, and apply it to that month only. Fill only empty categories or redo them all, with a preview first and an undo after. |
 | **Recurring** | Scheduled transactions (rent, subscriptions, paychecks) added automatically when they come due. Annual and twice-a-year bills can be **saved up for every month** (the yearly total ÷ 12), and monthly bills in the same category added in, plus an optional **extra each month** (for costs without a set bill, like car repairs), to set the category's budget, with a check that the money will be there in time. |
 | **Accounts** | Checking, savings, credit cards with payment tracking, and off-budget accounts such as investments and loans. Tick a credit card and its next payment shows as **pending** on the account you pay from (Checking by default): under its balance on Accounts and Overview, and as pending rows at the top of its transactions, with the balance after. **Savings goals** set a balance to reach for an account and show when you'd get there, on your budget and at your recent pace. |
 
@@ -197,7 +199,7 @@ PageVault watches this repository and installs new versions automatically (or wi
 
 ## Versioning
 
-Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-19_mk2_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
+Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-22_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
 
 Releases are named with their date. The first release of a day is just the date; later releases that same day add `mk1`, `mk2`, `mk3`… (the count starts over each day). The version is also shown inside the app.
 
@@ -207,6 +209,7 @@ Every release so far, newest first. Older releases are listed for reference; onl
 
 | Version | Notes |
 |---|---|
+| **2026-12-22** | **Within your means, and Auto-budget.** The Budget page now measures your budget against the 50/30/20 rule (needs, wants, savings) with percentages you can change, and warns when you're over your income or under your minimum savings rate. **Auto-budget** replaces the fill from 3-month average button: it builds a budget from your past spending, keeps needs and bills, trims wants to protect your savings, and shows a preview before anything changes. |
 | **2026-12-19 mk2** | **Life plan measures against take-home pay.** Housing (mortgage or rent, property tax, home insurance) is checked against 30% of take-home and everything car-related (payments, insurance, gas, upkeep) against 10% of take-home. The most house and car that fit use the same limits. |
 | **2026-12-19 mk1** | **Split transactions and fairer household splits.** Split any purchase into several categories from its editor; the parts stay together, show a **Split** tag, and count as one charge for bank matching and duplicate checks, so purchases bank sync added can be split too. Households can split shared costs **by take-home pay**. Mark personal categories (mortgage, utilities) as **household bills** and choose a **contribution** category for money you send your partner: those payments count toward who's put in what, and the household card suggests a monthly amount for one person to send the other. Only a short summary of those payments (date, amount, payee), and your monthly take-home when splitting by pay, is shared; never your other personal transactions. |
 | **2026-12-19** | **Bank sync: slow banks.** If your banks take too long to answer, bank sync tries once more on its own after 20 seconds, and otherwise says what happened instead of **no answer from the server**. Works best with PageVault 2026-12-19, which waits up to 2½ minutes for your banks. |

@@ -119,6 +119,22 @@
   table.t tr.dim th, table.t tr.dim td{opacity:.45}
   .pnav{display:inline-flex;gap:6px}
   .pnav .btn{padding:6px 12px}
+  .rulerow{padding:11px 0;border-bottom:1px solid var(--line-soft)}
+  .rulerow:last-of-type{border-bottom:0}
+  .rulerow .rl{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;font-size:14px;font-weight:600}
+  .rulerow .rl b{font-weight:800;font-variant-numeric:tabular-nums}
+  .rulerow small{display:block;font-size:12.5px;font-weight:500;color:var(--ink-soft);margin-top:5px}
+  .rulebar{position:relative;height:10px;border-radius:999px;background:var(--line-soft);margin-top:8px}
+  .rulebar i{display:block;height:100%;border-radius:999px;background:var(--k)}
+  .rulebar u{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink)}
+  .rule3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 12px}
+  .abrow{display:grid;grid-template-columns:minmax(0,1fr) 78px 78px;gap:10px;padding:7px 2px;border-bottom:1px solid var(--line-soft);font-size:13.5px;font-weight:600}
+  .abrow > :not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+  .abrow.hd{font-size:12px;font-weight:700;color:var(--ink-soft)}
+  .abrow small{display:block;font-size:11.5px;font-weight:500;color:var(--ink-soft)}
+  .abrow.same{color:var(--ink-soft);font-weight:500}
+  .rulecat{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:6px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;font-weight:600}
+  .rulecat select{width:auto;min-width:104px}
   .bud-row.fundrow{font-size:12.5px;font-weight:500;color:var(--ink-soft);padding:7px 20px}
   .bud-row.fundrow > span{grid-column:1 / -1}
   .bud-row.fundrow b{color:var(--ink);font-variant-numeric:tabular-nums}
@@ -630,7 +646,7 @@
 <div id="nojs" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:560px;margin:0 auto;padding:40px 22px;line-height:1.6;color:#101828;background:#fff">
   <div style="width:56px;height:56px;margin-bottom:16px"><svg width="56" height="56" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg0)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg></div>
   <h1 style="font-size:28px;font-weight:800;margin:0 0 10px;letter-spacing:-.02em">A Better Ledger</h1>
-  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-09 mk1 · by SeanwithanAI</p>
+  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-22 · by SeanwithanAI</p>
   <p style="margin:0 0 12px">This preview can’t run the app. Previews like the iPhone Files app show web pages without running them, so it stays blank here. To use it:</p>
   <p style="margin:0 0 12px"><b>Easiest, on any device:</b> use it online at <a href="https://seanwithanai.github.io/A-Better-Ledger/">seanwithanai.github.io/A-Better-Ledger</a>. Nothing to install, and your data stays in your browser on your device.</p>
   <p style="margin:0 0 12px"><b>On a computer:</b> double-click the file, or drag it onto Chrome, Edge, Firefox or Safari.</p>
@@ -640,7 +656,7 @@
 </div>
 <div class="app">
   <nav class="side" aria-label="Sections">
-    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-19</b></span></div>
+    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-22</b></span></div>
     <div class="seg modeseg" role="group" aria-label="Mode"><button type="button" data-mode="budget">Budgeting</button><button type="button" data-mode="plan">Planning</button></div>
     <div class="navlabel" id="navLabel"></div>
     <div id="navLinks" class="navlinks"></div>
@@ -1012,7 +1028,7 @@ const IDB = {
    page runs in Claude, otherwise in this browser ----
    t.att = [{id, n:name, ty:type, sz:bytes, w:'v' (PageVault) | 'a' (Claude) | 'l' (this browser), u:url}] */
 // version = the date of the update; a second update that day is "mk2", then "mk3"…
-const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-19 mk2', APP_BY = 'SeanwithanAI';   // bump the version with every update
+const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-22', APP_BY = 'SeanwithanAI';   // bump the version with every update
 let assetsNs;
 const getAssets = async () => { if(assetsNs !== undefined) return assetsNs; try{ assetsNs = window.claude && window.claude.use ? await window.claude.use('assets') : null; }catch(e){ assetsNs = null; } return assetsNs; };
 const IDBX = {
@@ -3909,6 +3925,185 @@ function wireUp(el){
   el.querySelectorAll('[data-skip]').forEach(b => b.onclick = () => { const s = S.scheds.find(x => x.id === b.dataset.skip); if(s){ skipOcc(s, b.dataset.d); render(); } });
 }
 
+/* ---- budgeting rule: needs / wants / savings as shares of take-home pay ----
+   S.settings.rule = {needs, wants, save} in percent, adding up to 100. The savings share is also the minimum savings
+   rate. cat.bk = 'need' | 'want' once chosen by hand; until then it's guessed from the name. Money set aside for
+   annual bills is a cost (a need or a want), not savings. */
+const RULE_DEF = {needs:50, wants:30, save:20};
+function ruleOf(){
+  const r = S.settings.rule;
+  return r && ['needs','wants','save'].every(k => Number.isFinite(r[k]) && r[k] >= 0) && Math.abs(r.needs + r.wants + r.save - 100) < 0.01 ? r : RULE_DEF;
+}
+// a new savings share: needs and wants split the rest in the same proportion as before
+function ruleWithSave(r, save){
+  const rest = 100 - save, base = r.needs + r.wants, needs = Math.round((base > 0 ? r.needs / base : 0.625) * rest * 10) / 10;
+  return {needs, wants:Math.round((rest - needs) * 10) / 10, save};
+}
+const WANT_RE = /\b(dining|restaurants?|eat(ing)? out|take ?-?out|fast food|coffee|bars?|alcohol|fun|entertainment|hobby|hobbies|games?|gaming|travel|vacations?|trips?|shopping|cloth(es|ing)|gifts?|subscriptions?|streaming|music|movies?|beauty|personal|charity|donations?|giving|spending money|allowance|wants?)\b/i;
+const NEED_RE = /\b(rent|mortgage|housing|hoa|utilit(y|ies)|electric(ity)?|power|gas|fuel|heat(ing)?|water|sewer|trash|garbage|internet|phones?|cell|mobile|grocer(y|ies)|food|insurance|medical|medicine|health|healthcare|doctors?|dent(al|ist)|pharmacy|prescriptions?|vision|child ?care|day ?care|kids?|school|tuition|loans?|debt|car|cars|auto|vehicle|transport(ation)?|transit|commut(e|ing)|parking|tax(es)?|bills?|pets?|vet|needs?|essentials?)\b/i;
+function catBk(c){
+  if(c.bk === 'need' || c.bk === 'want') return c.bk;
+  if(WANT_RE.test(c.name)) return 'want';
+  if(NEED_RE.test(c.name)) return 'need';
+  if((S.plans || []).some(p => p.cat === c.id && planLeft(p).n > 0) || saveUpScheds(c.id).length || S.scheds.some(s => s.c === c.id && !s.tr && !s.done && !s.paused && s.a < 0)) return 'need';
+  const g = grpName(c.g); return !WANT_RE.test(g) && NEED_RE.test(g) ? 'need' : 'want';
+}
+const pct1 = x => isFinite(x) ? (Math.round(x * 1000) / 10).toLocaleString('en-US') + '%' : '—';
+function ruleTotals(m, SI){
+  const t = {need:{b:0, s:0}, want:{b:0, s:0}, save:{b:0, s:0}};
+  S.cats.forEach(c => { if(c.income) return; const k = isSavCat(c.id) ? 'save' : catBk(c); t[k].b += budgetFor(c.id, m); t[k].s += SI.get(c.id + '|' + m) || 0; });
+  return t;
+}
+function ruleCard(m, SI, income, expected){
+  const R = ruleOf(), t = ruleTotals(m, SI), total = t.need.b + t.want.b + t.save.b;
+  const top = `<div class="card" id="ruleCard"><div class="card-h" style="--dot:var(--c)"><h2>Within your means</h2><span class="sub">${R.needs}/${R.wants}/${R.save} rule · <button type="button" class="linkbtn" id="ruleEdit">Edit</button></span></div><div class="card-b">`;
+  if(!income || !total) return top + `<div class="empty">${!total ? 'No budget for this month yet.' : 'Set your expected income to measure this budget.'} <button type="button" class="linkbtn" id="ruleAuto">Auto-budget from your past spending</button></div></div></div>`;
+  const over = total - income, target = Math.round(income * R.save / 100), short = target - t.save.b;
+  const verdict = over >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Over your means by ${money0(over)} a month.</b> You’ve budgeted ${money0(total)} of ${money0(income)} take-home.${short >= 100 ? ` Savings is also ${money0(short)} under your ${R.save}% minimum.` : ''}</span></div>`
+    : short >= 100 ? `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>Fits your income, but saves too little.</b> Savings is ${money0(short)} a month under your ${R.save}% minimum (${money0(target)}).</span></div>`
+    : `<div class="verdict"><span>✓</span><span><b>Within your means.</b> You’ve budgeted ${money0(total)} of ${money0(income)} take-home and meet your ${R.save}% savings minimum.</span></div>`;
+  const row = (name, k, share, color) => {
+    const v = t[k].b, goal = Math.round(income * share / 100), d = v - goal, save = k === 'save', off = save ? d <= -100 : d >= 100;
+    const note = Math.abs(d) < 100 ? 'right on target' : save ? (d > 0 ? money0(d) + ' above the minimum' : money0(-d) + ' short of the minimum') : d > 0 ? money0(d) + ' over the guideline' : money0(-d) + ' under the guideline';
+    return `<div class="rulerow" data-rule="${k}"><div class="rl"><span>${name}</span><span><b>${pct1(v / income)}</b> <span class="muted">${save ? 'minimum' : 'of up to'} ${share}%</span></span></div>
+      <div class="rulebar"><i style="width:${Math.max(0, Math.min(100, v / income * 100)).toFixed(1)}%;--k:${off ? 'var(--p)' : color}"></i><u style="left:${share}%"></u></div>
+      <small>${money0(v)} budgeted, ${note} · ${money0(t[k].s)} ${save ? 'saved' : 'spent'} so far</small></div>`;
+  };
+  return top + verdict + row('Needs', 'need', R.needs, 'var(--v)') + row('Wants', 'want', R.wants, 'var(--v)') + row('Savings', 'save', R.save, 'var(--c)')
+    + `<p class="hint" style="font-size:12.5px;margin-top:6px">${expected ? 'Measured against your expected take-home pay.' : 'Measured against what you’ve received so far this month. Set your expected income for a full-month check.'} Money set aside for annual bills counts as a cost, not savings.</p></div></div>`;
+}
+function editRule(){
+  const R = ruleOf(), cats = S.cats.filter(c => !c.income && !c.hh && !isSavCat(c.id) && !c.hidden);
+  openModal(`<h3>Budgeting rule</h3><p class="hint" style="margin-top:4px">Shares of your take-home pay. Savings is a minimum; needs and wants are upper limits.</p>
+    <div class="rule3">${[['needs','Needs'],['wants','Wants'],['save','Savings']].map(([k, n]) => `<label class="f"><span class="flabel">${n} (%)</span><input type="text" inputmode="decimal" id="rl_${k}" value="${R[k]}"></label>`).join('')}</div>
+    <p class="status" id="rlSum"></p>
+    ${cats.length ? `<div class="flabel" style="margin-top:14px">What each category counts as</div><p class="hint" style="font-size:12.5px">Guessed from the name until you change it.</p><div style="max-height:300px;overflow:auto">${cats.map(c => `<label class="rulecat"><span>${esc(c.name)}</span><select data-bk="${esc(c.id)}"><option value="need"${catBk(c) === 'need' ? ' selected' : ''}>Need</option><option value="want"${catBk(c) === 'want' ? ' selected' : ''}>Want</option></select></label>`).join('')}</div>` : ''}
+    <div class="actions"><button class="btn left" id="rlReset">Use 50/30/20</button><button class="btn" id="rlCancel">Cancel</button><button class="btn primary" id="rlSave">Save</button></div>`,
+  mEl => {
+    const ks = ['needs','wants','save'];
+    const read = () => { const o = {}; ks.forEach(k => { const v = $('rl_' + k).value.trim(); o[k] = /^\d+(\.\d+)?$/.test(v) ? +v : NaN; }); return o; };
+    const check = () => { const r = read(), sum = r.needs + r.wants + r.save, ok = Math.abs(sum - 100) < 0.01; $('rlSum').className = 'status' + (ok ? '' : ' bad'); $('rlSum').textContent = ok ? 'Adds up to 100%.' : isNaN(sum) ? 'Enter a number from 0 to 100 in each box.' : 'Adds up to ' + Math.round(sum * 10) / 10 + '%. It needs to be 100%.'; $('rlSave').disabled = !ok; };
+    ks.forEach(k => $('rl_' + k).oninput = check); check();
+    $('rlReset').onclick = () => { ks.forEach(k => $('rl_' + k).value = RULE_DEF[k]); check(); };
+    $('rlCancel').onclick = closeModal;
+    $('rlSave').onclick = () => {
+      S.settings.rule = read();
+      mEl.querySelectorAll('[data-bk]').forEach(i => { const c = IDX.cat.get(i.dataset.bk); if(c && i.value !== catBk(c)) c.bk = i.value; });
+      touch([], true); closeModal(); render();
+    };
+  });
+}
+
+/* ---- auto-budget ----
+   autoPlan is plain arithmetic (cents in, cents out). rows: {id, type:'need'|'want'|'save', cur, avg, locked, rest}.
+   Needs and bills are kept, savings gets at least its minimum, and wants are trimmed evenly to make room. If that
+   isn't enough, savings takes what's left so the budget still fits, and the shortfall is reported. */
+function autoPlan({income, rate, all, sweep, rows}){
+  const next = {}, target = Math.round(income * rate / 100), total = l => l.reduce((t, r) => t + next[r.id], 0);
+  const hasRest = rows.some(r => r.rest), open = r => !r.locked && !r.rest && (all || !r.cur) && !(r.type === 'save' && hasRest);
+  const sav = rows.filter(r => r.type === 'save' && !r.rest), openSav = sav.filter(open), fixedSav = sav.filter(r => !open(r));
+  const needs = rows.filter(r => r.type === 'need'), wants = rows.filter(r => r.type === 'want'), openWants = wants.filter(open);
+  needs.concat(wants).forEach(r => { next[r.id] = open(r) && r.avg > 0 && r.avg !== r.cur ? Math.ceil(r.avg / 500) * 500 : r.cur; });
+  sav.forEach(r => { next[r.id] = r.cur; });
+  const savFixed = total(fixedSav), wantOpen = total(openWants);
+  const room = Math.max(0, income - total(needs) - (total(wants) - wantOpen) - Math.max(target, savFixed));
+  if(wantOpen > room) openWants.forEach(r => { next[r.id] = Math.floor(next[r.id] * room / wantOpen / 100) * 100; });
+  const spend = total(needs) + total(wants), avail = Math.max(0, income - spend - savFixed);
+  let rest = 0;
+  if(hasRest) rest = avail;
+  else if(openSav.length){
+    const had = openSav.reduce((t, r) => t + r.cur, 0);
+    const amt = Math.floor((sweep ? avail : Math.min(avail, Math.max(target - savFixed, had))) / 100) * 100;
+    openSav.forEach(r => { next[r.id] = had ? Math.floor(amt * r.cur / had / 100) * 100 : 0; });
+    next[openSav[0].id] += amt - total(openSav);
+  }
+  rows.forEach(r => { if(r.rest) next[r.id] = rest; });
+  const saved = total(sav) + rest;
+  return {next, target, spend, saved, trimmed:Math.max(0, wantOpen - total(openWants)), over:Math.max(0, spend + saved - income), short:Math.max(0, target - saved), left:income - spend - saved};
+}
+// past months to average: up to n full months before this one, skipping a first month that started partway through
+function autoMonths(m, n){
+  const base = m < THIS_MONTH ? m : THIS_MONTH; if(!S.tx.length) return [];
+  const f = S.tx[S.tx.length - 1].d, first = +f.slice(8, 10) > 5 ? addMonths(f.slice(0, 7), 1) : f.slice(0, 7), out = [];
+  for(let k = 1; k <= n; k++){ const x = addMonths(base, -k); if(x >= first) out.push(x); }
+  return out;
+}
+// basis: a number of past months to average, 'month' (only the selected month: spent so far + still scheduled), or 'cur' (amounts already budgeted)
+function autoData(m, basis){
+  const one = typeof basis !== 'number', SI = spendIndex(), ms = one ? [m] : autoMonths(m, basis), mset = new Set(ms), L = payLink(), G = grLink();
+  const due = new Map(); let dueIn = 0;
+  if(one) S.scheds.forEach(x => { const k = kind(schedTx(x)), n = k ? occurrences(x, m + '-01', m + '-31').length : 0; if(!n) return; if(k === 'in') dueIn += n * x.a; else { const id = x.c && IDX.cat.has(x.c) ? x.c : '_none'; due.set(id, (due.get(id) || 0) - n * x.a * catShare(id)); } });
+  if(one) due.forEach((v, id) => SI.set(id + '|' + m, (SI.get(id + '|' + m) || 0) + v));
+  const avg = id => ms.length ? Math.max(0, Math.round(ms.reduce((t, x) => t + (SI.get(id + '|' + x) || 0), 0) / ms.length)) : 0;
+  let expected = 0, got = 0; const byCat = new Map();
+  S.cats.forEach(c => { if(c.income) expected += budgetFor(c.id, m); });
+  S.tx.forEach(t => { if(!mset.has(t.d.slice(0, 7)) || kind(t) !== 'in') return; const c = IDX.cat.get(t.c); if(c && /starting balance/i.test(c.name)) return; got += t.a; if(c) byCat.set(c.id, (byCat.get(c.id) || 0) + t.a); });
+  const best = [...byCat].sort((a, b) => b[1] - a[1])[0];
+  const rows = S.cats.filter(c => !c.income).map(c => {
+    const save = isSavCat(c.id), cur = budgetFor(c.id, m);
+    const locked = planBudget(c.id, m) !== null || saveUpBudget(c.id, m) !== null || !!(G && G.cat === c.id && m >= G.from);
+    return {id:c.id, name:c.name, hidden:!!c.hidden, type:save ? 'save' : catBk(c), cur, avg:basis === 'cur' ? cur : avg(c.id), locked, rest:c.id === restCat(), share:catShare(c.id)};
+  }).filter(r => !r.hidden || r.cur);
+  if(!rows.some(r => r.type === 'save')) rows.push({id:'_newsave', name:'Savings', type:'save', cur:0, avg:0, locked:false, rest:false, share:1, isNew:true});
+  return {ms, rows, expected, past:ms.length ? Math.max(0, Math.round((got + dueIn) / ms.length)) : 0, incCat:best ? best[0] : (S.cats.find(c => c.income && !(L && L.link.cat === c.id)) || {}).id || null, uncat:basis === 'cur' ? 0 : avg('_none')};
+}
+function autoBudget(m){
+  const lens = ui.curLens, st = {n:6, all:false, only:false}, R = ruleOf(); let D, P, income, rate;
+  const seg = (id, list, cur) => `<div class="seg" id="${id}" role="group">${list.map(([k, n]) => `<button type="button" data-o="${k}" aria-pressed="${k === cur}">${n}</button>`).join('')}</div>`;
+  const load = () => { D = withLens(lens, () => autoData(m, st.n)); };
+  load();
+  openModal(`<h3>Auto-budget</h3><p class="hint" style="margin-top:4px">Builds ${monthLabel(m)}’s budget from your spending or the amounts you’ve set. Nothing changes until you apply it.</p>
+    <label class="f"><span class="flabel">Minimum savings (% of take-home)</span><input type="text" inputmode="decimal" id="abRate" value="${R.save}"></label>
+    ${D.expected ? `<p class="hint" style="margin-top:12px">Take-home: <b>${money0(D.expected)}</b> a month, from your expected income.</p>` : `<label class="f"><span class="flabel">Take-home pay each month</span><input type="text" inputmode="decimal" id="abInc" value="${fmtIn(Math.floor(D.past / 100) * 100)}" placeholder="0"><small class="muted">Filled in from the months used below; change it if it’s not typical. Applying saves it as your expected income.</small></label>`}
+    <label class="f"><span class="flabel">Base it on</span><select id="abN"><option value="3">Average of the last 3 months</option><option value="6" selected>Average of the last 6 months</option><option value="12">Average of the last 12 months</option><option value="month">Only ${monthLabel(m)}’s spending</option><option value="cur">Amounts I’ve already budgeted</option></select></label>
+    <div class="f" style="margin-top:14px"><span class="flabel">Change</span>${seg('abMode', [['empty','Empty categories only'],['all','All categories']], 'empty')}</div>
+    <div class="f" style="margin-top:14px"><span class="flabel">Apply to</span>${seg('abScope', [['on','This month and later'],['only','This month only']], 'on')}</div>
+    <label class="check"><input type="checkbox" id="abSweep" checked><span>Put anything left over into savings<small>Off: savings gets the minimum and the rest stays unassigned.</small></span></label>
+    <div id="abOut" style="margin-top:16px" aria-live="polite"></div>
+    <div class="actions"><button class="btn" id="abCancel">Cancel</button><button class="btn primary" id="abApply">Use this budget</button></div>`,
+  () => {
+    let typed = false;
+    const changed = () => D.rows.filter(r => !r.rest && P.next[r.id] !== r.cur);
+    const draw = () => {
+      const rv = $('abRate').value.trim(); rate = /^\d+(\.\d+)?$/.test(rv) && +rv <= 100 ? +rv : NaN;
+      income = D.expected || (parseAmount($('abInc').value) || 0);
+      const stop = isNaN(rate) ? 'Enter a savings rate from 0 to 100.' : !D.ms.length ? 'An average needs at least one full month of past transactions. Under Base it on, pick this month only or the amounts you’ve already budgeted.' : st.n === 'cur' && !D.rows.some(r => r.cur) ? 'You haven’t budgeted any amounts for this month yet. Set some first, or base it on spending.' : income <= 0 ? 'Enter your monthly take-home pay.' : '';
+      if(stop){ P = null; $('abOut').innerHTML = `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span>${stop}</span></div>`; $('abApply').disabled = true; return; }
+      P = autoPlan({income, rate, all:st.all, sweep:$('abSweep').checked, rows:D.rows});
+      const trim = P.trimmed >= 100 ? ` Wants were trimmed by ${money0(P.trimmed)} to make room.` : '';
+      const v = P.over >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Still ${money0(P.over)} a month over your income.</b>${trim} ${st.all ? 'Needs, bills and linked amounts alone are more than you bring in, so one of those has to change.' : 'Amounts you already set are kept. Try All categories.'}</span></div>`
+        : P.short >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Fits your income, but savings is ${money0(P.short)} short of ${rate}%.</b>${trim} ${st.all ? `After needs and bills, ${money0(P.saved)} a month is left to save.` : 'Amounts you already set are kept. Try All categories.'}</span></div>`
+        : `<div class="verdict"><span>✓</span><span><b>Within your means, saving ${pct1(P.saved / income)}.</b> ${money0(P.spend)} to spending and ${money0(P.saved)} to savings.${trim}${P.left >= 100 ? ` ${money0(P.left)} stays unassigned.` : ''}</span></div>`;
+      const part = (name, type) => { const l = D.rows.filter(r => r.type === type && (r.cur || P.next[r.id])); if(!l.length) return '';
+        return `<div class="abrow hd"><span>${name} · ${pct1(l.reduce((t, r) => t + P.next[r.id], 0) / income)}</span><span>Now</span><span>New</span></div>` + l.map(r => `<div class="abrow${P.next[r.id] === r.cur ? ' same' : ''}" data-ab="${esc(r.id)}"><span>${esc(r.name)}${r.isNew ? '<small>New category</small>' : r.rest ? '<small>Whatever is left over</small>' : r.locked ? '<small>Set by bills, a plan or Groceries</small>' : ''}</span><span>${r.cur ? money0(r.cur) : '—'}</span><span>${money0(P.next[r.id])}</span></div>`).join(''); };
+      $('abOut').innerHTML = v + `<p class="hint" style="font-size:12.5px;margin:10px 0">${st.n === 'cur' ? 'Based on the amounts you’ve already budgeted, not your spending.' : st.n === 'month' ? `Based on ${monthLabel(m)} alone: spent so far plus what’s still scheduled.` : `Based on ${D.ms.length} full month${D.ms.length === 1 ? '' : 's'}${D.ms.length < st.n ? ' (all you have so far)' : ''}.`}${st.only ? ` Only ${monthLabel(m)} changes; other months and your savings percentage stay as they are.` : ''}${D.uncat >= 100 ? ` <b>${money0(D.uncat)} ${st.n === 'month' ? 'of this month’s' : 'a month of past'} spending has no category</b> and isn’t in this budget.` : ''}</p>` + part('Needs', 'need') + part('Wants', 'want') + part('Savings', 'save');
+      $('abApply').disabled = !changed().length && !!D.expected && (st.only || rate === ruleOf().save);
+    };
+    const wire = (id, fn) => $(id).querySelectorAll('button').forEach(b => b.onclick = () => { $(id).querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.o); draw(); });
+    $('abN').onchange = () => { const o = $('abN').value; st.n = +o || o; load(); if($('abInc') && !typed) $('abInc').value = fmtIn(Math.floor(D.past / 100) * 100); if(o === 'cur' && !st.all) $('abMode').querySelector('[data-o=all]').click(); else draw(); };
+    wire('abScope', o => { st.only = o === 'only'; });
+    wire('abMode', o => { st.all = o === 'all'; });
+    $('abRate').oninput = draw; $('abSweep').onchange = draw; if($('abInc')) $('abInc').oninput = () => { typed = true; draw(); };
+    $('abCancel').onclick = closeModal;
+    $('abApply').onclick = () => {
+      if(!P) return;
+      const undo = {m, rule:S.settings.rule, b:{}}, nm = addMonths(m, 1), set = (id, v) => { const later = storedBudget(id, nm); undo.b[id] = S.budgets[id] ? JSON.stringify(S.budgets[id]) : null; setBudget(id, m, v); if(st.only) setBudget(id, nm, later); };
+      const make = (name, o) => { let g = S.groups.find(x => !x.hh && (o.sav ? x.sav : x.income)); if(!g){ g = {id:uid(), name, income:!!o.income, sav:!!o.sav}; S.groups.push(g); } const c = {id:uid(), name, g:g.id, income:!!o.income, hidden:false}; S.cats.push(c); reindex(); return c.id; };
+      changed().forEach(r => set(r.isNew ? make('Savings', {sav:true}) : r.id, Math.round(P.next[r.id] / r.share)));
+      if(!D.expected) set(D.incCat || make('Income', {income:true}), income);
+      if(!st.only && rate !== ruleOf().save) S.settings.rule = ruleWithSave(ruleOf(), rate);
+      ui.autoUndo = undo; touch([], true, true); closeModal(); render();
+    };
+    draw();
+  });
+}
+function undoAutoBudget(){
+  const u = ui.autoUndo; if(!u) return; ui.autoUndo = null;
+  for(const id in u.b){ if(u.b[id]) S.budgets[id] = JSON.parse(u.b[id]); else delete S.budgets[id]; }
+  if(u.rule) S.settings.rule = u.rule; else delete S.settings.rule;
+  touch([], true, true); render();
+}
+
 /* ---- Budget ---- */
 const collapsed = (() => { try{ return new Set(JSON.parse(localStorage.getItem('ledger-collapsed') || '[]')); }catch(e){ return new Set(); } })();
 const saveCollapsed = () => { try{ localStorage.setItem('ledger-collapsed', JSON.stringify([...collapsed])); }catch(e){} };
@@ -3975,7 +4170,7 @@ function viewBudget(el){
   if(!basis) banner = `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>Set your expected income</b> to see how much is left to assign. Enter it in the Income section below${L ? '' : ', or link it to <a class="linkbtn" href="#future-pay">Future pay</a>'}.</span></div>`;
   else if(Math.abs(toAssign) < 100) banner = `<div class="verdict"><span>✓</span><span><b>Every dollar has a job.</b> ${money0(basis)} of ${ib ? 'expected' : 'received'} income is assigned: ${svWord}.</span></div>`;
   else if(toAssign > 0) banner = `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>${money0(toAssign)} left to assign.</b> You expect ${money0(basis)} and have assigned ${money0(assigned)}: ${svWord}. Give the rest a category or put it toward savings.</span></div>`;
-  else banner = `<div class="verdict warn"><span>!</span><span><b>Assigned ${money0(-toAssign)} more than you ${ib ? 'expect to earn' : 'received'}.</b> Your budget is ${money0(assigned)} against ${money0(basis)} of income. Trim a category or two.</span></div>`;
+  else banner = '';                    // over your income: the Within your means card says so
   if(LENS === 'shared') banner = hhBudgetBanner(tb + sb, m);
   const overBanner = overTot > 0 ? `<div class="verdict warn"><span>!</span><span><b>Over budget by ${money0(overTot)}</b> in ${overList.length + (uncat ? 1 : 0)} ${overList.length + (uncat ? 1 : 0) === 1 ? 'category' : 'categories'}: ${overList.slice(0, 5).map(o => esc(o.c.name) + ' ' + money0(-o.l.left)).join(', ')}${uncat ? (overList.length ? ', ' : '') + 'uncategorized ' + money0(uncat) : ''}${overList.length > 5 ? ', and more' : ''}. Move money from another category to cover it.</span></div>` : '';
 
@@ -4042,15 +4237,16 @@ function viewBudget(el){
   };
   const head4 = (a, b2, c2, d2) => `<div class="bud-row hd"><span>${a}</span><span>${b2}</span><span class="sp">${c2}</span><span>${d2}</span></div>`;
 
-  el.innerHTML = head('Budget', MONTH[mo-1] + ' <span>' + yy + '</span>', '<button class="btn" id="bFill" title="Fill empty budgets from your 3-month average"><span class="long">Fill empty from 3-month average</span><span class="short">Auto-fill</span></button>' + navBtns('bPrev', 'bNext', 'bToday'))
+  el.innerHTML = head('Budget', MONTH[mo-1] + ' <span>' + yy + '</span>', (LENS === 'shared' ? '<button class="btn" id="bFill" title="Fill empty budgets from your 3-month average"><span class="long">Fill empty from 3-month average</span><span class="short">Auto-fill</span></button>' : '<button class="btn" id="bAuto" title="Build a budget from your past spending">Auto-budget</button>') + navBtns('bPrev', 'bNext', 'bToday'))
     + `<div class="stack">
-      ${banner}${overBanner}
+      ${ui.autoUndo && ui.autoUndo.m === m && LENS !== 'shared' ? '<div class="verdict"><span>✓</span><span><b>Auto-budget applied.</b> Edit any amount below. <button type="button" class="linkbtn" id="bAutoUndo">Undo</button></span></div>' : ''}${banner}${overBanner}
       <div class="kpis">${LENS === 'shared' ? (() => { const L = hhLedger(m + '-01', m + '-31'), pin = Object.values(L.put).reduce((a, b) => a + b, 0) + L.other; return kpi('Budgeted', money0(tb + sb), 'Shared categories this month', 'var(--h)') + kpi('Spent', money(ts), tb ? pct(ts/tb) + ' of ' + money0(tb) + ' budgeted' : '&nbsp;', 'var(--s)') + kpi('Left', money0(Math.max(0, tl)), tl < 0 ? '<span class="bad">' + money0(-tl) + ' over</span>' : '&nbsp;', 'var(--v)') + kpi('Put in this month', money0(pin), hhPeople().map(u => esc(hhName(u)) + ' ' + money0(L.put[u] || 0)).join(' · '), 'var(--h)'); })() : `
         ${kpi(toAssign >= 0 ? 'Left to assign' : 'Over-assigned', basis ? money0(Math.abs(toAssign)) : '—', basis ? money0(basis) + (ib ? ' expected' : ' received') + ' − ' + money0(assigned) + ' assigned' : 'Set expected income', Math.abs(toAssign) < 100 && basis ? 'var(--v)' : toAssign < 0 ? 'var(--warn)' : 'var(--p)', toAssign < -99 ? 'bad' : '')}
         ${kpi('Spent', money(ts), tb ? pct(ts/tb) + ' of ' + money0(tb) + ' budgeted' : '&nbsp;', 'var(--s)')}
         ${kpi('Saved', money0(svDone), svPlan ? pct(svDone/svPlan) + ' of ' + money0(svPlan) + ' planned' + (fb ? ' (incl. bills)' : '') : 'Plan your savings below', 'var(--c)')}
         ${kpi('Income received', money0(ir), ib ? (ir >= ib ? '<span class="good">Plan met</span>' : money0(ib - ir) + ' still expected') : '&nbsp;', 'var(--v)')}`}
       </div>
+      ${LENS === 'shared' ? '' : ruleCard(m, SI, basis, !!ib)}
       <div class="tools" style="justify-content:flex-end"><button class="btn sm" id="bCollapse">Collapse all</button><button class="btn sm" id="bExpand">Expand all</button><button class="btn sm" id="bAddGroup">+ Add group</button></div>
       <div class="card"><div class="card-h" style="--dot:var(--s)"><h2>Spending</h2><span class="sub">${money0(ts)} of ${money0(tb)}</span></div>
         <div style="margin-top:12px">${head4('Category', 'Budget', 'Spent', 'Remaining')}
@@ -4066,7 +4262,8 @@ function viewBudget(el){
   $('bNext').onclick = () => { ui.bMonth = addMonths(m, 1); render(); };
   $('bToday').onclick = () => { ui.bMonth = THIS_MONTH; render(); };
   const u = $('bUncat'); if(u) u.onclick = () => setTxFilter({cat:'_none', period:m});
-  $('bFill').onclick = () => {
+  [['bAuto', () => autoBudget(m)], ['ruleAuto', () => autoBudget(m)], ['ruleEdit', editRule], ['bAutoUndo', undoAutoBudget]].forEach(([id, fn]) => { const b = $(id); if(b) b.onclick = fn; });
+  if($('bFill')) $('bFill').onclick = () => {
     let n = 0;
     S.cats.forEach(c => { if(c.income || isSavCat(c.id) || budgetFor(c.id, m)) return; const a = avgSpend(c.id, m, 3, SI); if(a > 0){ setBudget(c.id, m, roundUp(a / catShare(c.id), 1000)); n++; } });
     if(n) touch([], false, true);
@@ -4197,6 +4394,7 @@ function budgetOptions(c, m, SI){
     ${cat.income ? '' : `<label class="check"><input type="checkbox" id="boRo"${b.ro ? ' checked' : ''}><span>Roll leftover into next month<small>What you don’t ${sav ? 'save' : 'spend'} adds to next month; going over takes from it. Counts from ${monthLabel(b.from || m)}.</small></span></label>`}`}
     ${cat.income || sav ? '' : `<label class="check"><input type="checkbox" id="boSplit"${shr < 1 ? ' checked' : ''}><span>Split this bill with a partner<small>Enter the whole bill as the budget. Your budget, spending and what’s left for savings count your share; the whole bill shows beside it.</small></span></label>
     <label class="f" id="boSplitW" style="${shr < 1 ? '' : 'display:none'}"><span class="flabel">Your share (%)</span><input type="text" inputmode="decimal" id="boSplitP" value="${shr < 1 ? cat.split : splitPctDefault()}"></label>`}
+    ${cat.income || sav || cat.hh ? '' : `<label class="f"><span class="flabel">Counts as (budgeting rule)</span><select id="boBk"><option value="need"${catBk(cat) === 'need' ? ' selected' : ''}>Need</option><option value="want"${catBk(cat) === 'want' ? ' selected' : ''}>Want</option></select></label>`}
     <label class="check"><input type="checkbox" id="boHide"${cat.hidden ? ' checked' : ''}><span>Hide from pickers<small>It stays in reports and history</small></span></label>
     <div class="actions"><button class="btn" id="boTx">See transactions</button><button class="btn" id="boCancel">Cancel</button><button class="btn primary" id="boSave">Save</button></div>`,
   mEl => {
@@ -4208,6 +4406,7 @@ function budgetOptions(c, m, SI){
     $('boCancel').onclick = closeModal;
     $('boTx').onclick = () => { closeModal(); setTxFilter({cat:c, period:m}); };
     $('boSave').onclick = () => {
+      if($('boBk') && $('boBk').value !== catBk(cat)) cat.bk = $('boBk').value;
       const name = $('boName').value.trim(); if(name) cat.name = name;
       cat.g = $('boGrp').value; cat.income = isSavGroup(cat.g) ? false : !!(IDX.grp.get(cat.g) || {}).income;
       cat.hidden = $('boHide').checked;
