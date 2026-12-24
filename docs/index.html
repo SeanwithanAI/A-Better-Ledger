@@ -116,6 +116,25 @@
   table.t tr.dim th, table.t tr.dim td{opacity:.45}
   .pnav{display:inline-flex;gap:6px}
   .pnav .btn{padding:6px 12px}
+  @media (max-width:600px){
+    #lifeFit .lifetbl{min-width:0;width:100%;table-layout:fixed}
+    #lifeFit .lifetbl th,#lifeFit .lifetbl td{position:static;min-width:0;padding-left:2px;padding-right:2px;white-space:normal}
+    #lifeFit .lifetbl th:first-child{width:31%}
+    #lifeFit .lifetbl th small{display:block}
+    #lifeFit .lifetbl td br,#lifeFit .lifetbl td small{display:none}
+  }
+  .safetbl{margin-top:12px}
+  .planned{margin-top:16px}
+  .planned .ph{display:flex;justify-content:space-between;align-items:baseline;font-size:13.5px}
+  .planned .pr{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;padding:8px 4px;border:0;border-bottom:1px solid var(--line-soft);background:none;color:inherit;font:inherit;font-size:13.5px;font-weight:600;text-align:left;cursor:pointer}
+  .planned .pr:hover{background:var(--hover)}
+  .planned .pr small{display:block;font-size:12px;font-weight:500;color:var(--ink-soft)}
+  .lifetbl.safetbl tbody th{white-space:normal}
+  @media (max-width:600px){.lifetbl.safetbl th,.lifetbl.safetbl td{white-space:normal;padding-left:4px;padding-right:4px} .lifetbl.safetbl th:first-child{width:54%}}
+  .safetbl thead th.r{text-align:right}
+  .lifehow{margin-top:10px;font-size:12.5px}
+  .lifehow summary{cursor:pointer;color:var(--ink-soft);font-weight:600}
+  .lifehow p{font-size:12.5px;margin-top:6px;max-width:75ch}
   .rulerow{padding:11px 0;border-bottom:1px solid var(--line-soft)}
   .rulerow:last-of-type{border-bottom:0}
   .rulerow .rl{display:flex;justify-content:space-between;align-items:baseline;gap:4px 12px;flex-wrap:wrap;font-size:14px;font-weight:600}
@@ -378,6 +397,7 @@
   .lifetbl tr.tot th,.lifetbl tr.tot td{font-weight:800}
   .lifetbl tr.left th,.lifetbl tr.left td{font-weight:800;border-top:2px solid var(--line)}
   .lifetbl td.bad{color:var(--warn)} .lifetbl td.good{color:var(--v)}
+  .lifetbl tr.sep th,.lifetbl tr.sep td{border-top:2px solid var(--line)}
   .lifetbl tr.note th{font-weight:500;color:var(--ink-soft);font-size:12.5px}
   .lifefit{font-size:12.5px;padding:8px 10px;border-radius:8px;margin:6px 0}
   .lifefit.good{background:var(--v-tint, rgba(21,128,61,.08))}
@@ -643,7 +663,7 @@
 <div id="nojs" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:560px;margin:0 auto;padding:40px 22px;line-height:1.6;color:#101828;background:#fff">
   <div style="width:56px;height:56px;margin-bottom:16px"><svg width="56" height="56" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg0)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg></div>
   <h1 style="font-size:28px;font-weight:800;margin:0 0 10px;letter-spacing:-.02em">A Better Ledger</h1>
-  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-22 mk2 · by SeanwithanAI</p>
+  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-24 · by SeanwithanAI</p>
   <p style="margin:0 0 12px">This preview can’t run the app. Previews like the iPhone Files app show web pages without running them, so it stays blank here. To use it:</p>
   <p style="margin:0 0 12px"><b>Easiest, on any device:</b> use it online at <a href="https://seanwithanai.github.io/A-Better-Ledger/">seanwithanai.github.io/A-Better-Ledger</a>. Nothing to install, and your data stays in your browser on your device.</p>
   <p style="margin:0 0 12px"><b>On a computer:</b> double-click the file, or drag it onto Chrome, Edge, Firefox or Safari.</p>
@@ -653,7 +673,7 @@
 </div>
 <div class="app">
   <nav class="side" aria-label="Sections">
-    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-22 mk2</b></span></div>
+    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-24</b></span></div>
     <div class="seg modeseg" role="group" aria-label="Mode"><button type="button" data-mode="budget">Budgeting</button><button type="button" data-mode="plan">Planning</button></div>
     <div class="navlabel" id="navLabel"></div>
     <div id="navLinks" class="navlinks"></div>
@@ -1025,7 +1045,7 @@ const IDB = {
    page runs in Claude, otherwise in this browser ----
    t.att = [{id, n:name, ty:type, sz:bytes, w:'v' (PageVault) | 'a' (Claude) | 'l' (this browser), u:url}] */
 // version = the date of the update; a second update that day is "mk2", then "mk3"…
-const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-22 mk2', APP_BY = 'SeanwithanAI';   // bump the version with every update
+const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-24', APP_BY = 'SeanwithanAI';   // bump the version with every update
 let assetsNs;
 const getAssets = async () => { if(assetsNs !== undefined) return assetsNs; try{ assetsNs = window.claude && window.claude.use ? await window.claude.use('assets') : null; }catch(e){ assetsNs = null; } return assetsNs; };
 const IDBX = {
@@ -2144,7 +2164,7 @@ function lifeMonth(m){
   const L = lifeCfg(), H = L.house, f = Math.pow(1 + (L.infl || 0) / 100, monthsSince(THIS_MONTH, m) / 12);
   const moved = H.on && m >= H.month, ends = new Set(moved && H.sell ? H.ends || [] : []);
   (L.cars || []).forEach(c => { if(c.ends && m >= c.month) ends.add(c.ends); });
-  let you = 0, budget = 0, saving = 0, ended = 0, debtNow = 0, carNow = 0, homeNow = 0;
+  let you = 0, budget = 0, want = 0, saving = 0, ended = 0, debtNow = 0, carNow = 0, homeNow = 0;
   const homeCats = new Set(H.ends || []);
   S.cats.forEach(c => {
     if(c.hh) return;
@@ -2152,11 +2172,11 @@ function lifeMonth(m){
     if(c.income){ you += v; return; }
     if(isSavCat(c.id)){ if(c.id !== restCat()) saving += v; return; }
     if(ends.has(c.id)){ ended += v; return; }
-    budget += v;
+    budget += v; if(catBk(c) === 'want') want += v;
     if(homeCats.has(c.id)) homeNow += v; else if(LIFE_DEBT.test(c.name)) debtNow += v;
     if(LIFE_CAR.test(c.name)) carNow += v;
   });
-  budget = Math.round(budget * f);
+  budget = Math.round(budget * f); want = Math.round(want * f);
   const sp = L.spouse, spouse = sp.on && m >= sp.from ? Math.round(sp.pay * Math.pow(1 + (sp.raise || 0) / 100, monthsSince(sp.from, m) / 12)) : 0;
   const spouseCosts = sp.on && m >= sp.from ? Math.round(sp.costs * f) : 0;
   let kids = 0, care = 0;
@@ -2176,11 +2196,11 @@ function lifeMonth(m){
   const gy = lifeGrossYou(m), ratio = gy && you ? gy / you : 1.33;
   const gross = (gy || Math.round(you * ratio)) + (spouse ? (sp.gross ? Math.round(sp.gross / 12 * Math.pow(1 + (sp.raise || 0) / 100, monthsSince(sp.from, m) / 12)) : Math.round(spouse * ratio)) : 0);
   const housing = moved ? piti : homeNow, debt = housing + debtNow + carLoans, carCost = carNow + cars;
-  return {you, spouse, income, budget, ended, spouseCosts, kids, care, house, cars, spend, left:income - spend, saving, gross, housing, debt, carCost};
+  return {you, spouse, income, budget, ended, spouseCosts, kids, care, house, cars, spend, left:income - spend, saving, gross, housing, debt, carCost, want, need:spend - want};
 }
 // a calendar year as a monthly average
 function lifeYear(y){
-  const keys = ['you','spouse','income','budget','ended','spouseCosts','kids','care','house','cars','spend','left','saving','gross','housing','debt','carCost'], t = {};
+  const keys = ['you','spouse','income','budget','ended','spouseCosts','kids','care','house','cars','spend','left','saving','gross','housing','debt','carCost','want','need'], t = {};
   keys.forEach(k => t[k] = 0);
   for(let mo = 1; mo <= 12; mo++){ const r = lifeMonth(y + '-' + pad(mo)); keys.forEach(k => t[k] += r[k]); }
   keys.forEach(k => t[k] = Math.round(t[k] / 12));
@@ -2231,7 +2251,7 @@ function viewLifePlan(el){
     <button class="btn sm" type="button" data-lcdel="${i}">Remove ${esc(c.name || 'car')}</button></div>`;
   el.innerHTML = head('Planning', 'Life plan <span>' + ys[0] + '–' + ys[ys.length - 1] + '</span>', '')
     + `<div class="stack">${verdict}
-      ${(H.on || (L.cars || []).length) ? `<div class="card"><div class="card-h" style="--dot:${chk.over.length || chk.terms.length ? 'var(--warn)' : 'var(--v)'}"><h2>Does it fit your income?</h2><span class="sub">${chk.over.length ? 'Over a guideline in ' + [...new Set(chk.over.map(o => o[1]))].join(', ') : 'Within the usual guidelines'}</span></div><div class="card-b">${chk.html}</div></div>` : ''}
+      ${last.income > 0 ? `<div class="card" id="lifeFit"><div class="card-h" style="--dot:${chk.missed.length || chk.terms.length ? 'var(--warn)' : 'var(--v)'}"><h2>Does it fit your income?</h2><span class="sub">${chk.missed.length ? 'Misses a guideline in ' + (chk.missed.length === ys.length ? 'every year' : chk.missed.join(', ')) : 'Within the guidelines every year'} · <button type="button" class="linkbtn" id="lifeRuleEdit">Edit</button></span></div><div class="card-b">${chk.html}</div></div>` : ''}
       <div class="card"><div class="card-h" style="--dot:var(--v)"><h2>Each year at a glance</h2><span class="sub">What goes out each month, against take-home pay (green line), and what’s left</span></div><div class="card-b">${chart}</div></div>
       <div class="card"><div class="card-h" style="--dot:var(--c)"><h2>Your budget each year</h2><span class="sub">Monthly</span></div><div class="card-b">${table}</div></div>
       <div class="grid2">
@@ -2273,6 +2293,7 @@ function viewLifePlan(el){
     setPath(i.dataset.lf, kind === 'text' && v === '' && /ends$/.test(i.dataset.lf) ? null : v); touch([], true); render();
   }));
   el.querySelectorAll('[data-lfend]').forEach(i => i.onchange = () => { const s = new Set(H.ends || []); if(i.checked) s.add(i.dataset.lfend); else s.delete(i.dataset.lfend); H.ends = [...s]; touch([], true); render(); });
+  if($('lifeRuleEdit')) $('lifeRuleEdit').onclick = editRule;
   $('lkAdd').onclick = () => { const n = (L.kids || []).length; (L.kids = L.kids || []).push({name:'Child ' + (n + 1), born:addMonths(THIS_MONTH, 24 + n * 24), care:'daycare', basics:80000, gp:20000, after:0}); touch([], true); render(); };
   $('lcAdd').onclick = () => { (L.cars = L.cars || []).push({name:'New car', month:addMonths(THIS_MONTH, 12), price:4000000, down:500000, rate:7, months:60, ins:0, ends:null}); touch([], true); render(); };
   el.querySelectorAll('[data-lkdel]').forEach(b => b.onclick = () => { L.kids.splice(+b.dataset.lkdel, 1); touch([], true); render(); });
@@ -2281,18 +2302,20 @@ function viewLifePlan(el){
 // how the plan measures up to the usual guidelines, year by year
 function lifeChecks(ys, Y){
   const L = lifeCfg(), H = L.house, pc = (a, b) => b > 0 ? a / b * 100 : 0;
-  const rows = [['Housing', 'housing', LIFE_HOME_PCT, 'Mortgage or rent, property tax, home insurance'], ['Car costs', 'carCost', LIFE_CAR_PCT, 'Car payments, insurance, gas, upkeep (' + (S.cats.filter(c => !c.income && !c.hh && LIFE_CAR.test(c.name)).map(c => c.name).join(', ') || 'none') + ')']];
-  const over = [];
-  const body = rows.map(([n, k, lim, what]) => `<tr><th>${n} <small class="muted">up to ${lim}%</small><br><small class="muted" style="font-weight:400">${esc(what)}</small></th>${Y.map((r, i) => { const v = pc(r[k], r.income); if(v > lim + 0.5) over.push([n, ys[i], v, lim]); return `<td class="r ${v > lim + 0.5 ? 'bad' : 'good'}">${r.income ? Math.round(v) + '%' : '—'}<br><small class="muted">${money0(r[k])}</small></td>`; }).join('')}</tr>`).join('');
+  // 50/30/20 (or your own split) every year; housing and cars only once you plan one. What's left counts as room to save.
+  const R = ruleOf(), planned = H.on || (L.cars || []).length;
+  const rows = [['Needs', 'need', R.needs], ['Wants', 'want', R.wants], ['Left to save', 'left', R.save, true]].concat(planned ? [['Housing', 'housing', LIFE_HOME_PCT], ['Car costs', 'carCost', LIFE_CAR_PCT]] : []);
+  const over = [], miss = new Set();
+  const body = rows.map(([n, k, lim, min], ri) => `<tr${ri === 3 ? ' class="sep"' : ''} data-fit="${k}"><th>${n} <small class="muted">${min ? 'at least' : 'up to'} ${lim}%</small></th>${Y.map((r, i) => { const v = pc(r[k], r.income), off = r.income > 0 && (min ? v < lim - 0.5 : v > lim + 0.5); if(off){ miss.add(ys[i]); if(ri > 2) over.push([n, ys[i], v, lim]); } return `<td class="r ${off ? 'bad' : 'good'}">${r.income ? (v <= -0.5 ? '−' : '') + Math.abs(Math.round(v)) + '%' : '—'}<br><small class="muted">${r[k] < 0 ? '−' : ''}${money0(Math.abs(r[k]))}</small></td>`; }).join('')}</tr>`).join('');
   const terms = [];
   (L.cars || []).forEach(c => {
     if(c.price && c.down < c.price * 0.2) terms.push(`<b>${esc(c.name)}:</b> ${money0(c.down)} down is ${Math.round(c.down / c.price * 100)}% (20% would be ${money0(Math.round(c.price * 0.2))})`);
     if(c.months > 48) terms.push(`<b>${esc(c.name)}:</b> a ${c.months}-month loan is longer than 4 years`);
   });
-  return {over, terms, html:`<div class="lifewrap"><table class="lifetbl"><thead><tr><th>Share of take-home pay</th>${ys.map(y => `<th class="r">${y}</th>`).join('')}</tr></thead><tbody>${body}
-    <tr class="note"><th>Take-home a month</th>${Y.map(r => `<td class="r muted">${money0(r.income)}</td>`).join('')}</tr></tbody></table></div>
+  return {over, terms, missed:[...miss].sort(), html:`<div class="lifewrap"><table class="lifetbl"><thead><tr><th>Share of take-home pay</th>${ys.map(y => `<th class="r">${y}</th>`).join('')}</tr></thead><tbody>${body}
+    </tbody></table></div>
     ${terms.length ? `<p class="hint" style="margin-top:8px">${terms.join('<br>')}</p>` : ''}
-    <p class="hint" style="font-size:12.5px;margin-top:8px">Guidelines use take-home pay (after taxes and deductions): housing up to ${LIFE_HOME_PCT}% (mortgage or rent, property tax and home insurance), and everything car-related up to ${LIFE_CAR_PCT}% (payments, insurance, gas and upkeep), with 20% down and a loan of 4 years or less. Your take-home comes from your income budget${L.spouse.on ? ', plus your spouse’s take-home from the plan' : ''}. Car costs count budget lines with gas, fuel, auto, car, vehicle, parking or toll in the name.</p>`};
+    <details class="lifehow"><summary>How this is measured</summary><p class="hint">Everything is a share of monthly take-home pay${L.spouse.on ? ', including your spouse’s' : ''}. Wants are the budget categories you count as wants. Needs are the rest of your budget plus what you plan here: a spouse’s costs, kids, child care, a house and cars. Left to save is what remains, including any savings you already budget.${planned ? ` Housing is the mortgage or rent, property tax and home insurance. Car costs are payments, insurance, gas and upkeep (from your budget: ${esc(S.cats.filter(c => !c.income && !c.hh && LIFE_CAR.test(c.name)).map(c => c.name).join(', ') || 'none')}). Both are also part of the shares above. For a car, aim for 20% down and a loan of 4 years or less.` : ''}</p></details>`};
 }
 // the most house and car that fit the guidelines in the year you buy
 function lifeMaxHouse(){
@@ -2683,7 +2706,7 @@ function viewOverview(el){
         <div class="card"><div class="card-h" style="--dot:var(--c)"><h2>Recent transactions</h2><a class="sub linkbtn" href="#transactions">All transactions</a></div>
           <div style="padding-top:10px">${recent.map(t => txRowHtml(t)).join('')}</div><div style="height:8px"></div></div>
         <div class="card"><div class="card-h" style="--dot:var(--p)"><h2>Accounts</h2><a class="sub linkbtn" href="#accounts">Net ${money0(net)} · trend</a></div>
-          <div class="card-b"><div class="blist">${live.map(a => `<button type="button" class="brow" data-acct="${esc(a.id)}"><span class="nm">${esc(a.name)}${a.off ? '<span class="tag">Off budget</span>' : ''}</span><span class="am ${(bal.get(a.id) || 0) < 0 ? 'bad' : ''}" style="text-align:right">${money(bal.get(a.id) || 0)}${pendingLine(a.id)}</span></button>`).join('') || '<div class="empty">No accounts yet.</div>'}</div></div></div>
+          <div class="card-b">${safeLine()}<div class="blist">${live.map(a => `<button type="button" class="brow" data-acct="${esc(a.id)}"><span class="nm">${esc(a.name)}${a.off ? '<span class="tag">Off budget</span>' : ''}</span><span class="am ${(bal.get(a.id) || 0) < 0 ? 'bad' : ''}" style="text-align:right">${money(bal.get(a.id) || 0)}${pendingLine(a.id)}</span></button>`).join('') || '<div class="empty">No accounts yet.</div>'}</div></div></div>
       </div>
       ${cardsCard(true)}
       <div class="cols-2-1">
@@ -3922,6 +3945,167 @@ function wireUp(el){
   el.querySelectorAll('[data-skip]').forEach(b => b.onclick = () => { const s = S.scheds.find(x => x.id === b.dataset.skip); if(s){ skipOcc(s, b.dataset.d); render(); } });
 }
 
+/* ---- safe to move to savings ----
+   Looks ahead day by day from today's checking balance. Whatever stays above the lowest point ahead, less the minimum
+   you always keep, can go to savings. S.settings.safe = {acct, keep (cents), every (cents a month, or null = estimate),
+   planned:[{id, name, a (cents), c, rep:0 once | 1 weekly | 2 every 2 weeks, d}]}. Planned items only shape this card: no transactions, no budget changes. */
+const SAFE_DAYS = 75, SAFE_KEEP = 25000;
+// plain arithmetic, in cents. days: [{out, in}] from today. Money out is taken before money in on the same day.
+// now = safe today; after[i] = safe in total once day i's money is in, if nothing was moved before
+function safePlan(start, keep, days){
+  const low = [], end = [], hold = []; let b = start;
+  days.forEach((x, i) => { b -= x.out; low[i] = b; b += x.in; end[i] = b; });
+  const room = v => Math.max(0, Math.floor((v - keep) / 100) * 100), after = [];
+  let min = Infinity, at = 0;
+  for(let i = days.length - 1; i >= 0; i--){ after[i] = room(Math.min(end[i], min)); hold[i] = min < end[i] ? at : -1; if(low[i] <= min){ min = low[i]; at = i; } }
+  return {now:room(Math.min(start, min)), low:min, at, end, after, hold, short:Math.max(0, keep - min)};
+}
+const plannedList = () => ((S.settings.safe || {}).planned || []);
+function plannedDates(p, to){          // from today on; a one-time plan is over once its day has passed
+  if(!p.rep) return p.d >= TODAY && p.d <= to ? [p.d] : [];
+  const out = [], step = 7 * p.rep, gap = Math.round((new Date(TODAY + 'T12:00:00') - new Date(p.d + 'T12:00:00')) / 864e5);
+  for(let d = addDays(p.d, Math.max(0, Math.ceil(gap / step)) * step); d <= to; d = addDays(d, step)) out.push(d);
+  return out;
+}
+function safeData(){
+  const st = S.settings.safe || {}, from = fromAccounts(), acct = from.find(a => a.id === st.acct) || payoffInfo().acct;
+  if(!acct) return null;
+  const keep = Number.isFinite(st.keep) ? st.keep : SAFE_KEEP, end = addDays(TODAY, SAFE_DAYS - 1), tomorrow = addDays(TODAY, 1);
+  const items = [], sch = new Map(), cardPay = new Map(), cards = S.accounts.filter(a => a.cc && !a.closed);
+  const put = (d, name, a, pay) => { if(a && d <= end) items.push({d, name, a, pay:!!pay}); };
+  const plan = (c, d, a) => { if(c){ const k = c + '|' + d.slice(0, 7); sch.set(k, (sch.get(k) || 0) + a); } };
+  let start = 0, bills = 0, pays = 0;
+  S.tx.forEach(t => { if(t.acct !== acct.id) return; if(t.d > TODAY && t.a > 0) put(t.d, t.p || 'Money in', t.a); else start += t.a; });
+  S.scheds.forEach(s => occurrences(s, '0000-01-01', end).forEach(d => {
+    const day = d < TODAY ? TODAY : d, name = s.p || (s.a < 0 ? 'Bill' : 'Money in'), mine = s.acct === acct.id;
+    if(s.a > 0){ if(mine && d >= TODAY){ put(d === TODAY ? tomorrow : d, name, s.a, !s.tr); if(!s.tr) pays++; } return; }   // late money in isn't counted until it arrives
+    if(!s.tr) plan(s.c, day, -s.a);
+    const card = mine && cards.find(a => (s.p || '').toLowerCase().includes(a.name.toLowerCase()));
+    if(card){ if(!cardPay.has(card.id)) cardPay.set(card.id, {d:day, a:-s.a}); bills++; }                                // a scheduled card payment: counted once, with the card
+    else if(mine || (isCard(s.acct) && !s.tr)){ put(day, name + (mine ? '' : ' (on a card)'), s.a); bills++; }
+  }));
+  // card charges not paid yet come out today, or on the day a payment is scheduled; then later pay over time payments
+  cards.forEach(a => {
+    const due = Math.max(0, cardInfo(a.id).due), p = cardPay.get(a.id);
+    if(due || p) put(p ? p.d : TODAY, a.name + ' payment', -Math.max(due, p ? p.a : 0));
+    plansOn(a.id).forEach(q => planMonths(q).forEach(m => { if(m < THIS_MONTH || (q.paid || []).includes(m)) return; plan(q.cat, m, q.pay); if(m > THIS_MONTH) put(dueDateOf(q, m), q.name, -q.pay); }));
+  });
+  // paychecks from Future pay, only when none are scheduled
+  const L = pays ? null : payLink();
+  if(L) for(let m = THIS_MONTH; m <= end.slice(0, 7); m = addMonths(m, 1)) (payExpectedMonth(m) || {checks:[]}).checks.forEach(k => {
+    if(k.date < TODAY || S.tx.some(t => t.c === L.link.cat && t.a > 0 && t.d >= addDays(k.date, -3) && t.d <= addDays(k.date, 3))) return;   // already deposited
+    put(k.date === TODAY ? tomorrow : k.date, 'Paycheck', Math.floor(k.net * 100), true); pays++;
+  });
+  // planned spending is held for its day, and uses up its category's budget (or your own everyday number) first
+  const planC = new Map(), planM = new Map(), bump = (M, k, a) => M.set(k, (M.get(k) || 0) + a);
+  plannedList().forEach(p => plannedDates(p, end).forEach(d => { put(d, p.name, -p.a); bump(planM, d.slice(0, 7), p.a); if(p.c) bump(planC, p.c + '|' + d.slice(0, 7), p.a); }));
+  // everyday spending: each category's budget (or 3-month average) that isn't spent or scheduled yet, spread over the month
+  const SI = spendIndex(), perDay = new Map();
+  const left = (m, all, fresh) => { let t = avgSpend('_none', THIS_MONTH, 3, SI) - (fresh ? 0 : SI.get('_none|' + m) || 0); t = Math.max(0, t);
+    S.cats.forEach(c => {
+      if(c.income || isSavCat(c.id) || fundGroupOfCat(c.id) || saveUpBudget(c.id, m) !== null || (hhOn() && !!c.hh !== !!acct.hh)) return;
+      const sh = catShare(c.id), b = budgetFor(c.id, m) || avgSpend(c.id, THIS_MONTH, 3, SI);
+      t += Math.max(0, b / sh - (fresh ? 0 : (SI.get(c.id + '|' + m) || 0) / sh) - (sch.get(c.id + '|' + m) || 0) - (all ? 0 : planC.get(c.id + '|' + m) || 0));
+    }); return t; };
+  const est = Math.round(left(addMonths(THIS_MONTH, 1), true, true)), own = Number.isFinite(st.every);
+  for(let m = THIS_MONTH; m <= end.slice(0, 7); m = addMonths(m, 1)){
+    const n = dim(+m.slice(0, 4), +m.slice(5, 7) - 1), days = m === THIS_MONTH ? n - +TODAY.slice(8, 10) + 1 : n;
+    perDay.set(m, Math.ceil(own ? Math.max(0, st.every * days / n - (planM.get(m) || 0)) / days : left(m, false, m !== THIS_MONTH) / days));
+  }
+  const days = Array.from({length:SAFE_DAYS}, (_, i) => { const d = addDays(TODAY, i); return {d, out:perDay.get(d.slice(0, 7)), in:0}; }), at = new Map(days.map((x, i) => [x.d, i]));
+  items.sort((a, b) => a.d < b.d ? -1 : a.d > b.d ? 1 : a.a - b.a).forEach(x => { const y = days[at.get(x.d)]; if(x.a < 0) y.out -= x.a; else y.in += x.a; });
+  const R = safePlan(start, keep, days), rows = []; let moved = R.now;
+  [...new Set(items.filter(x => x.pay).map(x => x.d))].slice(0, 3).forEach(d => { const i = at.get(d), tot = Math.max(moved, R.after[i]); rows.push({d, keep:R.end[i] - tot, more:tot - moved, hold:R.hold[i]}); moved = tot; });
+  return {acct, from, keep, start, items, days, R, rows, est, every:own ? st.every : est, own, ready:pays > 0 && bills > 0, pays, bills};
+}
+const safeDay = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {weekday:'short', month:'short', day:'numeric'});
+function safeCard(){
+  if(LENS === 'shared') return '';
+  const D = safeData(); if(!D) return '';
+  const top = sub => `<div class="card" id="safeCard"><div class="card-h" style="--dot:var(--v)"><h2>Safe to move to savings</h2><span class="sub">${sub}</span></div><div class="card-b">`;
+  if(!D.ready) return top('') + `<div class="empty">To work out what can leave ${esc(D.acct.name)}, add ${!D.pays ? 'your paychecks' : ''}${!D.pays && !D.bills ? ' and ' : ''}${!D.bills ? 'the bills that come out on a set day (mortgage, car payment)' : ''} as recurring. <button type="button" class="linkbtn" id="safeAdd">${!D.pays ? 'Add a paycheck' : 'Add a bill'}</button></div></div></div>`;
+  const {R} = D, lowD = D.days[R.at].d, big = D.items.filter(x => x.d === lowD && x.a < 0).slice(0, 2).map(x => esc(x.name)).join(' and '), next = D.rows.find(r => r.more > 0);
+  // what the money left in checking is for: the biggest things due after day i (-1 = now), through its lowest day j
+  const holdFor = (i, j) => {
+    if(j < 0) return '';
+    const a = i < 0 ? '' : D.days[i].d, z = D.days[j].d, l = D.items.filter(x => x.a < 0 && x.d > a && x.d <= z).sort((x, y) => x.a - y.a), names = [...new Set(l.map(x => x.name))];
+    if(!l.length) return '';
+    const one = l.every(x => x.d === l[0].d), d = one ? l[0].d : z;
+    return names.slice(0, 2).map(esc).join(', ') + (names.length > 2 ? ' and more' : '') + (d === TODAY ? ' today' : (one ? ' on ' : ' through ') + safeDay(d));
+  };
+  const nowFor = holdFor(-1, R.low < D.start ? R.at : -1), dayAt = d => D.days.findIndex(x => x.d === d);
+  const why = `Checking is lowest on ${safeDay(lowD)}${big ? ', after ' + big : ''}: ${money0(R.low)}`;
+  const verdict = R.short >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Don’t move anything yet.</b> ${why}, which is ${money0(R.short)} under the ${money0(D.keep)} you want to keep.</span></div>`
+    : R.now ? `<div class="verdict"><span>✓</span><span><b>You can move ${money0(R.now)} now.</b> ${D.start - R.now < D.keep + 100 ? `That leaves your ${money0(D.keep)} minimum in checking.` : `Leave ${money0(D.start - R.now)} in checking${nowFor ? ' to cover what’s due, including ' + nowFor : ' for what’s coming up'}. That includes your ${money0(D.keep)} minimum.`}</span></div>`
+    : `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>Wait${next ? ' until ' + safeDay(next.d) : ''}.</b> ${why}, about the ${money0(D.keep)} you want to keep.</span></div>`;
+  let b = D.start, i = 0;
+  const upto = D.items.filter(x => x.d <= lowD), list = upto.map(x => { while(i < D.days.length && D.days[i].d <= x.d){ b -= D.days[i].out + D.items.filter(y => y.d === D.days[i].d && y.a < 0).reduce((t, y) => t + y.a, 0); i++; } b += x.a;
+    return `<tr><th>${esc(x.name)}<small class="muted" style="display:block;font-weight:500">${x.d === TODAY ? 'Today' : safeDay(x.d)}</small></th><td class="r${x.a > 0 ? ' good' : ''}">${x.a > 0 ? '+' : ''}${money0(x.a)}</td><td class="r muted">${money0(b)}</td></tr>`; }).join('');
+  return top(`${esc(D.acct.name)} · <button type="button" class="linkbtn" id="safeEdit">Edit</button>`) + verdict
+    + `<table class="lifetbl safetbl"><thead><tr><th>When</th><th class="r">Keep in checking</th><th class="r">Can move</th></tr></thead><tbody>
+      <tr><th>Today</th><td class="r">${money0(D.start - R.now)}</td><td class="r${R.now ? ' good' : ' muted'}">${money0(R.now)}</td></tr>
+      ${D.rows.map(r => `<tr><th>${safeDay(r.d)} payday${holdFor(dayAt(r.d), r.hold) ? `<small class="muted" style="display:block;font-weight:500">Holds money for ${holdFor(dayAt(r.d), r.hold)}</small>` : ''}</th><td class="r">${money0(r.keep)}</td><td class="r${r.more ? ' good' : ' muted'}">${money0(r.more)}${r.more ? ' more' : ''}</td></tr>`).join('')}</tbody></table>
+    ${plannedHtml()}
+    <details class="lifehow"><summary>What’s counted</summary><p class="hint">Starts with ${money0(D.start)} in ${esc(D.acct.name)} and looks ${SAFE_DAYS} days ahead at paychecks, recurring bills, unpaid card charges, and about <b>${money0(D.every)}</b> a month of everyday spending${D.own ? ' (your number)' : ' (budget not yet spent or scheduled)'}. Planned spending comes out of that first and is held for its day. Each later row assumes you moved the amounts above it. A bill that isn’t in Recurring is treated as everyday spending, so add anything due on a set day.</p>
+      ${list ? `<table class="lifetbl safetbl"><thead><tr><th>Until the lowest day</th><th class="r">Amount</th><th class="r">Balance</th></tr></thead><tbody>${list}</tbody></table>` : ''}</details></div></div>`;
+}
+function plannedHtml(){
+  const l = plannedList().map(p => ({p, d:p.rep ? plannedDates(p, addDays(TODAY, 14))[0] || p.d : p.d})).filter(x => x.p.rep || x.d >= TODAY).sort((a, b) => a.d < b.d ? -1 : 1);
+  const wd = d => new Date(d + 'T12:00:00').toLocaleDateString('en-US', {weekday:'long'});
+  return `<div class="planned"><div class="ph"><b>Planned spending</b><button type="button" class="linkbtn" id="plannedAdd">+ Add</button></div>${l.length ? l.map(({p, d}) => `<button type="button" class="pr" data-planned="${esc(p.id)}"><span>${esc(p.name)}<small>${p.rep === 1 ? 'Every ' + wd(d) : p.rep === 2 ? 'Every other ' + wd(d) + ', next ' + shortDate(d) : d === TODAY ? 'Today' : safeDay(d)}</small></span><span>${money0(p.a)}</span></button>`).join('') : '<p class="hint" style="font-size:12.5px">Weekly gas and groceries, or a dinner out. The money is held in checking until that day.</p>'}</div>`;
+}
+function editPlanned(id){
+  const p = id ? plannedList().find(x => x.id === id) : null, cats = S.cats.filter(c => !c.income && !isSavCat(c.id) && (!c.hidden || (p && p.c === c.id)));
+  const d = p || {name:'', a:0, c:null, rep:1, d:TODAY};
+  openModal(`<h3>${p ? 'Edit planned spending' : 'Add planned spending'}</h3><p class="hint" style="margin-top:4px">Holds money in checking until that day. It doesn’t add a transaction or change your budget.</p>
+    <div class="row2"><label class="f"><span class="flabel">What for</span><input type="text" id="pnName" value="${esc(d.name)}" placeholder="e.g. Gas, Dinner out"></label>
+      <label class="f"><span class="flabel">Amount</span><input type="text" inputmode="decimal" id="pnAmt" value="${fmtIn(d.a)}" placeholder="0"></label></div>
+    <div class="row2"><label class="f"><span class="flabel">How often</span><select id="pnRep">${[[1,'Every week'],[2,'Every 2 weeks'],[0,'Just once']].map(([v, n]) => `<option value="${v}"${v === d.rep ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+      <label class="f"><span class="flabel">Next date</span><input type="date" id="pnDate" value="${esc(d.rep ? plannedDates(d, addDays(TODAY, 14))[0] || d.d : d.d)}"></label></div>
+    <label class="f"><span class="flabel">Budget category</span><select id="pnCat"><option value="">None (on top of your budget)</option>${cats.map(c => `<option value="${esc(c.id)}"${c.id === d.c ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select><small class="muted">Uses up this category’s budget first, so it isn’t counted twice.</small></label>
+    <p class="status bad" id="pnErr"></p><div class="actions">${p ? '<button class="btn danger left" id="pnDel">Delete</button>' : ''}<button class="btn" id="pnCancel">Cancel</button><button class="btn primary" id="pnSave">${p ? 'Save' : 'Add'}</button></div>`, () => {
+    let picked = !!p; $('pnCat').onchange = () => { picked = true; };
+    $('pnName').oninput = () => { if(picked) return; const n = $('pnName').value.trim().toLowerCase(), hit = n.length > 2 && cats.find(c => { const x = c.name.toLowerCase(); return x === n || new RegExp('\\b' + n.replace(/[^a-z0-9 ]/g, '.') + '\\b').test(x) || n.split(/\s+/).includes(x); }); $('pnCat').value = hit ? hit.id : ''; };
+    const store = l => { S.settings.safe = Object.assign({}, S.settings.safe, {planned:l.filter(x => x.rep || x.d >= TODAY)}); touch([], true); closeModal(); render(); };
+    $('pnCancel').onclick = closeModal;
+    if(p) $('pnDel').onclick = () => store(plannedList().filter(x => x !== p));
+    $('pnSave').onclick = () => {
+      const name = $('pnName').value.trim(), a = parseAmount($('pnAmt').value), day = $('pnDate').value, r = +$('pnRep').value;
+      const err = !name ? 'Enter what it’s for.' : !a || a < 0 ? 'Enter an amount above $0.' : !/^\d{4}-\d\d-\d\d$/.test(day) || day < TODAY ? 'Pick today or a later date.' : '';
+      if(err){ $('pnErr').textContent = err; return; }
+      const x = {id:p ? p.id : uid(), name, a, c:$('pnCat').value || null, rep:r, d:day};
+      store(p ? plannedList().map(y => y === p ? x : y) : plannedList().concat([x]));
+    };
+  });
+}
+function safeLine(){                   // one line for Overview
+  if(LENS === 'shared') return '';
+  const D = safeData(); if(!D || !D.ready) return '';
+  const next = D.rows.find(r => r.more > 0);
+  return `<p class="hint" id="safeLine" style="font-size:13px;margin:0 0 8px">${D.R.now ? `<b class="good">${money0(D.R.now)}</b> is safe to move from ${esc(D.acct.name)} to savings.` : `<b>Keep it all in ${esc(D.acct.name)}</b> for now${next ? `; ${money0(next.more)} can move ${safeDay(next.d)}` : ''}.`} <a class="linkbtn" href="#recurring">Details</a></p>`;
+}
+function editSafe(){
+  const D = withLens(ui.curLens, safeData), st = S.settings.safe || {};
+  openModal(`<h3>Safe to move to savings</h3>
+    <label class="f"><span class="flabel">Account your bills come out of</span><select id="sfAcct">${D.from.map(a => `<option value="${esc(a.id)}"${a.id === D.acct.id ? ' selected' : ''}>${esc(a.name)}</option>`).join('')}</select></label>
+    <label class="f"><span class="flabel">Always keep at least</span><input type="text" inputmode="decimal" id="sfKeep" value="${fmtIn(D.keep) || '0'}"><small class="muted">A cushion for surprises. Checking never plans to go below this.</small></label>
+    <label class="f"><span class="flabel">Everyday spending a month (optional)</span><input type="text" inputmode="decimal" id="sfEvery" value="${Number.isFinite(st.every) ? fmtIn(st.every) || '0' : ''}" placeholder="${fmtIn(Math.round(D.est / 100) * 100) || '0'}"><small class="muted">Groceries, gas, dining and so on, including anything you’ve planned, but not your recurring bills. Leave blank to use your budget.</small></label>
+    <p class="status bad" id="sfErr"></p><div class="actions"><button class="btn" id="sfCancel">Cancel</button><button class="btn primary" id="sfSave">Save</button></div>`, () => {
+    $('sfCancel').onclick = closeModal;
+    $('sfSave').onclick = () => {
+      const k = parseAmount($('sfKeep').value), ev = $('sfEvery').value.trim(), e = ev ? parseAmount(ev) : null;
+      if(k === null || k < 0 || (ev && (e === null || e < 0))){ $('sfErr').textContent = 'Enter amounts of $0 or more.'; return; }
+      S.settings.safe = Object.assign({}, S.settings.safe, {acct:$('sfAcct').value, keep:k, every:e}); touch([], true); closeModal(); render();
+    };
+  });
+}
+function wireSafe(){
+  if($('plannedAdd')) $('plannedAdd').onclick = () => editPlanned(null);
+  document.querySelectorAll('[data-planned]').forEach(b => b.onclick = () => editPlanned(b.dataset.planned));
+  if($('safeEdit')) $('safeEdit').onclick = editSafe;
+  if($('safeAdd')) $('safeAdd').onclick = () => { const pay = !withLens(ui.curLens, safeData).pays; editSched(null, pay ? {p:'Paycheck', unit:'week', every:2} : null); if(pay){ const b = document.querySelector('#sSign [data-s=in]'); if(b) b.click(); } };
+}
+
 /* ---- budgeting rule: needs / wants / savings as shares of take-home pay ----
    S.settings.rule = {needs, wants, save} in percent, adding up to 100. The savings share is also the minimum savings
    rate. cat.bk = 'need' | 'want' once chosen by hand; until then it's guessed from the name. Money set aside for
@@ -4493,6 +4677,7 @@ function viewRecurring(el){
         ${kpi('Recurring bills', money0(monthlyBills), 'A month, on average', 'var(--hol)')}
         ${kpi('Recurring income', money0(monthlyInc), live.length + ' active schedule' + (live.length === 1 ? '' : 's'), 'var(--v)')}
       </div>
+      ${safeCard()}
       <div class="calwrap"><div class="dow" aria-hidden="true"><div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div></div>
         <div class="cgrid">${days.map(cell).join('')}</div>
         <p class="hint" style="margin:12px 4px 2px;font-size:12.5px">Green outline is a day income is scheduled. Checked items were already added; a red ring means it’s overdue. Click an empty day to schedule something on it.</p></div>
@@ -4507,6 +4692,7 @@ function viewRecurring(el){
   $('rPrev').onclick = () => { ui.rMonth = addMonths(M, -1); render(); };
   $('rNext').onclick = () => { ui.rMonth = addMonths(M, 1); render(); };
   $('rToday').onclick = () => { ui.rMonth = THIS_MONTH; render(); };
+  wireSafe();
   $('addSch').onclick = () => editSched(null);
   if($('suAdd')) $('suAdd').onclick = () => editSched(null, {unit:'year', every:1, su:true});
   if($('suMonthly')) $('suMonthly').onclick = () => { const cs = saveUpCats(); S.scheds.forEach(s => { if(!s.su && !s.tr && s.a < 0 && !s.done && !s.paused && perMonth(s) >= 1 && cs.includes(s.c)) s.su = true; }); touch([], true); snapshotSaveUp(); render(); };
