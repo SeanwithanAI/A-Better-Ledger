@@ -200,7 +200,7 @@ PageVault watches this repository and installs new versions automatically (or wi
 
 ## Versioning
 
-Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-24_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
+Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-26_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
 
 Releases are named with their date. The first release of a day is just the date; later releases that same day add `mk1`, `mk2`, `mk3`… (the count starts over each day). The version is also shown inside the app.
 
@@ -210,6 +210,7 @@ Every release so far, newest first. Older releases are listed for reference; onl
 
 | Version | Notes |
 |---|---|
+| **2026-12-26** | **See a whole day on the Recurring calendar.** Click a day to list everything on it, including items hidden behind "+1 more", with the day's totals. Pick an item in the list to edit it. |
 | **2026-12-24** | **Safe to move to savings.** Recurring now shows how much you can move out of checking today, how much has to stay for upcoming bills, and how much more you can move after each of your next paydays. It looks ahead at paychecks, recurring bills, unpaid card charges and everyday spending, and always keeps a minimum you choose. Add **planned spending** (gas every week, a dinner on Saturday) and the money is held until that day, using up its category's budget first; it never adds a transaction. Overview shows the short answer. **50/30/20 in Life plan.** "Does it fit your income?" now shows needs, wants and what's left to save as shares of take-home pay for each of the next 5 years, using the same percentages and categories as the Budget page. Housing and car limits join the same table once you plan a house or car, and the fine print is tucked under "How this is measured". |
 | **2026-12-22 mk2** | **Simpler example pay.** Future pay starts new setups with round example numbers and plain range and rating names. Pay settings you've saved are unchanged. |
 | **2026-12-22 mk1** | **No more Google Fonts, and a Future pay fix.** The app now uses your device's own system font, so opening it no longer contacts Google. Text may look slightly different. Opening **Future pay** for the first time no longer replaces your expected income with its example salary: it's only sent to your budget once you turn on **Fill in expected income on the Budget page**. If you already use that, nothing changes; if you never entered your salary there, turn it off and check your expected income. |
