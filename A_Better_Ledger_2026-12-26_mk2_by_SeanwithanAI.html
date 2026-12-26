@@ -134,6 +134,7 @@
   .safetbl thead th.r{text-align:right}
   .lifehow{margin-top:10px;font-size:12.5px}
   .lifehow summary{cursor:pointer;color:var(--ink-soft);font-weight:600}
+  .lifehow ul{font-size:12.5px;margin:4px 0 0;padding-left:18px;max-width:75ch}
   .lifehow p{font-size:12.5px;margin-top:6px;max-width:75ch}
   .rulerow{padding:11px 0;border-bottom:1px solid var(--line-soft)}
   .rulerow:last-of-type{border-bottom:0}
@@ -657,13 +658,74 @@
     .welcome{padding:22px 18px}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.aqbtn,#askAi{--aqcard:var(--surface);--aqink:var(--ink);--aqmut:var(--ink-soft);--aqline:var(--line);--aqsoft:var(--field);--aqacc:var(--v);--aqon:var(--on-accent);--aqbad:var(--warn)}
+/* ==== ASK AI: start ==== */
+.aqbtn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border:1px solid var(--aqline);border-radius:10px;background:var(--aqcard);color:var(--aqacc);font:inherit;font-size:14px;font-weight:650;line-height:1;white-space:nowrap;cursor:pointer;flex:none}
+.aqbtn svg{width:16px;height:16px;flex:none}
+.aqbtn:hover{border-color:var(--aqacc)}
+.aqbtn:focus-visible,#askAi :focus-visible{outline:2px solid var(--aqacc);outline-offset:2px}
+html.aqlock{overflow:hidden}
+#askAi{box-sizing:border-box;width:min(680px,100vw - 24px);max-width:none;max-height:min(880px,100vh - 32px);max-height:min(880px,100dvh - 32px);margin:auto;padding:0;border:1px solid var(--aqline);border-radius:16px;background:var(--aqcard);color:var(--aqink);font-size:15px;line-height:1.45;text-align:left;overflow:hidden}
+#askAi[open]{display:flex;flex-direction:column}
+#askAi::backdrop{background:rgba(10,14,20,.55)}
+#askAi *{box-sizing:border-box}
+#askAi [hidden]{display:none!important}
+#askAi .aqh{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 12px 12px 20px;border-bottom:1px solid var(--aqline)}
+#askAi h2{margin:0;font-size:18px;line-height:1.3;font-weight:700;color:var(--aqink);letter-spacing:0;text-transform:none}
+#askAi .aqx{width:40px;height:40px;border:0;border-radius:10px;background:none;color:var(--aqmut);font:inherit;font-size:17px;cursor:pointer}
+#askAi .aqb{padding:14px 20px 20px;overflow-y:auto;overscroll-behavior:contain;flex:1 1 auto;min-height:0}
+#askAi p{margin:0}
+#askAi .aqp{color:var(--aqmut)}
+#askAi .aqp b{color:var(--aqink)}
+#askAi .aql{display:block;margin:16px 0 6px;padding:0;font-size:14px;font-weight:650;color:var(--aqink);letter-spacing:0;text-transform:none}
+#askAi .aqe{display:flex;flex-direction:column;border:1px solid var(--aqline);border-radius:12px;overflow:hidden}
+#askAi .aqe button{display:block;width:100%;min-height:44px;margin:0;padding:10px 14px;border:0;border-bottom:1px solid var(--aqline);border-radius:0;background:none;color:var(--aqink);font:inherit;font-weight:400;text-align:left;white-space:normal;cursor:pointer}
+#askAi .aqe button:last-child{border-bottom:0}
+#askAi .aqe button:hover{background:var(--aqsoft)}
+#askAi .aqe button:focus-visible{outline-offset:-2px}
+#askAi .aqe button[aria-pressed="true"]{background:var(--aqsoft);color:var(--aqacc);font-weight:650}
+#askAi textarea,#askAi input[type=text]{display:block;width:100%;margin:0;padding:10px 12px;border:1px solid var(--aqline);border-radius:10px;background:var(--aqsoft);color:var(--aqink);font:inherit;font-size:16px;line-height:1.45;resize:vertical;box-shadow:none}
+#askAi textarea::placeholder,#askAi input::placeholder{color:var(--aqmut);opacity:1}
+#askAi #aqOut{font-size:13px;line-height:1.5}
+#askAi .aqr{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+#askAi .aqm{margin-top:8px;font-size:13px;color:var(--aqmut)}
+#askAi .aqn{margin-top:8px;font-size:14px;color:var(--aqacc);font-weight:600}
+#askAi .aqd{margin:16px 0 0;padding:0;border:1px solid var(--aqline);border-radius:12px;background:none}
+#askAi .aqd summary{padding:12px 14px;min-height:44px;cursor:pointer;color:var(--aqink);font-size:15px;font-weight:400}
+#askAi .aqd>*:not(summary){margin-left:14px;margin-right:14px}
+#askAi .aqd>textarea,#askAi .aqd>input[type=text]{width:calc(100% - 28px)}
+#askAi .aqd>*:last-child{margin-bottom:14px}
+#askAi .aqs{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 16px}
+#askAi .aqt{margin-top:8px;padding-top:8px;border-top:1px solid var(--aqline)}
+#askAi .aqs label{display:flex;align-items:flex-start;gap:10px;min-height:40px;margin:0;padding:8px 0;font-size:15px;font-weight:400;color:var(--aqink);letter-spacing:0;text-transform:none;cursor:pointer}
+#askAi .aqs input{flex:none;width:18px;height:18px;margin:2px 0 0;padding:0;accent-color:var(--aqacc)}
+#askAi .aqs small{display:block;font-size:13px;color:var(--aqmut)}
+#askAi .aqdec{margin-top:10px;padding:12px;border-radius:10px;background:var(--aqsoft);white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
+#askAi .aqf{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--aqline)}
+#askAi #aqSay{flex:1 0 100%;font-size:14px;font-weight:600;color:var(--aqacc)}
+#askAi #aqSay:empty{display:none}
+#askAi #aqSay.bad{color:var(--aqbad)}
+#askAi .aqc{min-height:44px;padding:0 26px;border:0;border-radius:10px;background:var(--aqacc);color:var(--aqon);font:inherit;font-size:16px;font-weight:650;cursor:pointer}
+#askAi .aqo{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:14px;color:var(--aqmut)}
+#askAi .aqo a{display:inline-flex;align-items:center;min-height:40px;color:var(--aqacc);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:560px){
+  #askAi{width:100vw;height:100vh;height:100dvh;max-height:none;border:0;border-radius:0}
+  #askAi .aqh{padding-left:16px}
+  #askAi .aqb{padding:12px 16px 18px}
+  #askAi .aqf{padding-left:16px;padding-right:16px}
+  #askAi .aqc{flex:1 0 100%}
+}
+@media(max-width:600px){.hrow{gap:8px}.hrow .bname{font-size:15px;line-height:1.2;white-space:normal}.hrow .aqbtn{width:40px;min-height:40px;padding:0;justify-content:center;font-size:0;gap:0}.hrow .aqbtn svg{width:20px;height:20px}}
+@media print{.aqbtn{display:none}}
+/* ==== ASK AI: end ==== */
 </style>
 </head>
 <body>
 <div id="nojs" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;max-width:560px;margin:0 auto;padding:40px 22px;line-height:1.6;color:#101828;background:#fff">
   <div style="width:56px;height:56px;margin-bottom:16px"><svg width="56" height="56" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg0)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg></div>
   <h1 style="font-size:28px;font-weight:800;margin:0 0 10px;letter-spacing:-.02em">A Better Ledger</h1>
-  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-26 · by SeanwithanAI</p>
+  <p style="margin:-6px 0 14px;color:#667085;font-weight:600">Budget and Planner · Version 2026-12-26 mk2 · by SeanwithanAI</p>
   <p style="margin:0 0 12px">This preview can’t run the app. Previews like the iPhone Files app show web pages without running them, so it stays blank here. To use it:</p>
   <p style="margin:0 0 12px"><b>Easiest, on any device:</b> use it online at <a href="https://seanwithanai.github.io/A-Better-Ledger/">seanwithanai.github.io/A-Better-Ledger</a>. Nothing to install, and your data stays in your browser on your device.</p>
   <p style="margin:0 0 12px"><b>On a computer:</b> double-click the file, or drag it onto Chrome, Edge, Firefox or Safari.</p>
@@ -673,7 +735,7 @@
 </div>
 <div class="app">
   <nav class="side" aria-label="Sections">
-    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-26</b></span></div>
+    <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="ablg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B3D2E"/><stop offset="1" stop-color="#15803D"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="url(#ablg1)"/><path d="M8.5 21.5V50c8.5-1.6 17-1 23.5 2.6 6.5-3.6 15-4.2 23.5-2.6V21.5" fill="#0A3226" opacity=".55"/><path d="M32 21c-6.2-3.6-14.2-4.2-21-2.6V47c6.8-1.6 14.8-1 21 2.6z" fill="#FFFFFF"/><path d="M32 21c6.2-3.6 14.2-4.2 21-2.6V47c-6.8-1.6-14.8-1-21 2.6z" fill="#EEF5F1"/><path d="M32 21v28.6" stroke="#B7CCC2" stroke-width="1.2"/><g stroke="#A7C1B5" stroke-width="1.7" stroke-linecap="round" fill="none"><path d="M15 25.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 30.7c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 36.2c3.9-.5 8.3-.2 12.6 1.2"/><path d="M15 41.7c3.9-.5 8.3-.2 9 .6"/></g><g fill="none" stroke="#15803D" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M36.5 41l4.6-5.6 3.6 2.8 4.8-7.4"/><path d="M45.8 30.6l3.8-.2.1 3.8"/></g><circle cx="49" cy="15.5" r="7.2" fill="#FBBF24" stroke="#0B3D2E" stroke-width="1.6"/><path d="M51.2 12.6c-.6-.7-1.4-1-2.3-1-1.3 0-2.3.7-2.3 1.8 0 2.4 4.8 1.4 4.8 3.9 0 1.1-1.1 1.9-2.5 1.9-1 0-1.9-.4-2.5-1.1M49 10.4v1.3M49 19.3v1.3" fill="none" stroke="#0B3D2E" stroke-width="1.5" stroke-linecap="round"/></svg><span class="bname">A Better Ledger<small>Budget and Planner</small><small class="by">by SeanwithanAI</small><b class="ver" id="appVer">2026-12-26 mk2</b></span></div>
     <div class="seg modeseg" role="group" aria-label="Mode"><button type="button" data-mode="budget">Budgeting</button><button type="button" data-mode="plan">Planning</button></div>
     <div class="navlabel" id="navLabel"></div>
     <div id="navLinks" class="navlinks"></div>
@@ -1045,7 +1107,7 @@ const IDB = {
    page runs in Claude, otherwise in this browser ----
    t.att = [{id, n:name, ty:type, sz:bytes, w:'v' (PageVault) | 'a' (Claude) | 'l' (this browser), u:url}] */
 // version = the date of the update; a second update that day is "mk2", then "mk3"…
-const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-26', APP_BY = 'SeanwithanAI';   // bump the version with every update
+const APP_NAME = 'A Better Ledger', APP_VERSION = '2026-12-26 mk2', APP_BY = 'SeanwithanAI';   // bump the version with every update
 let assetsNs;
 const getAssets = async () => { if(assetsNs !== undefined) return assetsNs; try{ assetsNs = window.claude && window.claude.use ? await window.claude.use('assets') : null; }catch(e){ assetsNs = null; } return assetsNs; };
 const IDBX = {
@@ -2640,7 +2702,7 @@ window.addEventListener('resize', () => {           // phones fire resize while 
 });
 
 function head(eyebrow, title, tools){
-  return `<div class="pagehead"><div><p class="eyebrow">${eyebrow}</p><h1>${title}</h1></div><div class="tools">${tools || ''}</div></div>`;
+  return `<div class="pagehead"><div><p class="eyebrow">${eyebrow}</p><h1>${title}</h1></div><div class="tools">${tools || ''}<button type="button" class="aqbtn" data-askai aria-haspopup="dialog" aria-label="Ask AI" title="Ask AI about your data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12z"/><path d="M9.8 10a2.3 2.3 0 1 1 3.2 2.1c-.6.3-1 .7-1 1.4M12 16.2h.01"/></svg>Ask AI</button></div></div>`;
 }
 const navBtns = (prev, next, mid) => `<button class="btn" id="${prev}" aria-label="Previous">&larr;</button>${mid ? `<button class="btn" id="${mid}">Today</button>` : ''}<button class="btn" id="${next}" aria-label="Next">&rarr;</button>`;
 function kpi(label, val, delta, dot, cls){
@@ -4024,20 +4086,24 @@ function safeCard(){
   const D = safeData(); if(!D) return '';
   const top = sub => `<div class="card" id="safeCard"><div class="card-h" style="--dot:var(--v)"><h2>Safe to move to savings</h2><span class="sub">${sub}</span></div><div class="card-b">`;
   if(!D.ready) return top('') + `<div class="empty">To work out what can leave ${esc(D.acct.name)}, add ${!D.pays ? 'your paychecks' : ''}${!D.pays && !D.bills ? ' and ' : ''}${!D.bills ? 'the bills that come out on a set day (mortgage, car payment)' : ''} as recurring. <button type="button" class="linkbtn" id="safeAdd">${!D.pays ? 'Add a paycheck' : 'Add a bill'}</button></div></div></div>`;
-  const {R} = D, lowD = D.days[R.at].d, big = D.items.filter(x => x.d === lowD && x.a < 0).slice(0, 2).map(x => esc(x.name)).join(' and '), next = D.rows.find(r => r.more > 0);
+  const {R} = D, lowD = D.days[R.at].d, lowOut = D.items.filter(x => x.d === lowD && x.a < 0).map(x => esc(x.name)), lowIn = D.items.reduce((t, x) => x.d === lowD && x.a > 0 ? t + x.a : t, 0), next = D.rows.find(r => r.more > 0);
   // what the money left in checking is for: the biggest things due after day i (-1 = now), through its lowest day j
   const holdFor = (i, j) => {
     if(j < 0) return '';
     const a = i < 0 ? '' : D.days[i].d, z = D.days[j].d, l = D.items.filter(x => x.a < 0 && x.d > a && x.d <= z).sort((x, y) => x.a - y.a), names = [...new Set(l.map(x => x.name))];
     if(!l.length) return '';
     const one = l.every(x => x.d === l[0].d), d = one ? l[0].d : z;
-    return names.slice(0, 2).map(esc).join(', ') + (names.length > 2 ? ' and more' : '') + (d === TODAY ? ' today' : (one ? ' on ' : ' through ') + safeDay(d));
+    return names.slice(0, 2).map(esc).join(names.length > 2 ? ', ' : ' and ') + (names.length > 2 ? ' and more' : '') + (d === TODAY ? ' today' : (one ? ' on ' : ' through ') + safeDay(d));
   };
   const nowFor = holdFor(-1, R.low < D.start ? R.at : -1), dayAt = d => D.days.findIndex(x => x.d === d);
-  const why = `Checking is lowest on ${safeDay(lowD)}${big ? ', after ' + big : ''}: ${money0(R.low)}`;
-  const verdict = R.short >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Don’t move anything yet.</b> ${why}, which is ${money0(R.short)} under the ${money0(D.keep)} you want to keep.</span></div>`
-    : R.now ? `<div class="verdict"><span>✓</span><span><b>You can move ${money0(R.now)} now.</b> ${D.start - R.now < D.keep + 100 ? `That leaves your ${money0(D.keep)} minimum in checking.` : `Leave ${money0(D.start - R.now)} in checking${nowFor ? ' to cover what’s due, including ' + nowFor : ' for what’s coming up'}. That includes your ${money0(D.keep)} minimum.`}</span></div>`
-    : `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>Wait${next ? ' until ' + safeDay(next.d) : ''}.</b> ${why}, about the ${money0(D.keep)} you want to keep.</span></div>`;
+  // the tightest day is a forecast, taken before any money that comes in that same day
+  const big = lowOut.length > 2 ? lowOut.slice(0, 2).join(', ') + ' and more' : lowOut.join(' and '), cushion = `${money0(D.keep)} cushion`;
+  const tight = lowD === TODAY && !big && R.low >= 0 ? `You have about ${money0(R.low)} to work with today.` : `Your tightest day ahead is ${lowD === TODAY ? 'today' : safeDay(lowD)}. ${big ? 'After ' + big + ', checking' : 'Checking'} would ${R.low < 0 ? `be about ${money0(-R.low)} overdrawn` : `be down to about ${money0(R.low)}`}${lowIn ? `, before the ${money0(lowIn)} coming in that day` : ''}.`;
+  const chance = next ? `<span style="display:block;margin-top:6px"><b>Next chance:</b> about ${money0(next.more)} after your ${safeDay(next.d)} payday.</span>` : '';
+  const left = D.start - R.now;
+  const verdict = R.short >= 100 ? `<div class="verdict warn"><span>!</span><span><b>Don’t move anything yet.</b> ${tight} ${R.low < 0 ? `You’d need ${money0(R.short)} more to cover that${D.keep ? ` and keep your ${cushion}` : ''}.` : `That’s ${money0(R.short)} less than the ${cushion} you want to keep.`}${chance}</span></div>`
+    : R.now ? `<div class="verdict"><span>✓</span><span><b>You can move ${money0(R.now)} now.</b> ${left < D.keep + 100 ? (D.keep ? `That leaves just your ${cushion} in checking.` : 'That’s everything in checking, because your cushion is set to $0.') : `Leave the other ${money0(left)} in checking. It covers ${nowFor || 'what’s coming up'}${D.keep ? `, plus your ${cushion}` : ''}.`}</span></div>`
+    : `<div class="verdict" style="background:var(--p-tint)"><span>!</span><span><b>Nothing extra to move right now.</b> ${tight} ${D.keep ? `That’s just your ${cushion}.` : 'That leaves nothing spare.'}${chance}</span></div>`;
   let b = D.start, i = 0;
   const upto = D.items.filter(x => x.d <= lowD), list = upto.map(x => { while(i < D.days.length && D.days[i].d <= x.d){ b -= D.days[i].out + D.items.filter(y => y.d === D.days[i].d && y.a < 0).reduce((t, y) => t + y.a, 0); i++; } b += x.a;
     return `<tr><th>${esc(x.name)}<small class="muted" style="display:block;font-weight:500">${x.d === TODAY ? 'Today' : safeDay(x.d)}</small></th><td class="r${x.a > 0 ? ' good' : ''}">${x.a > 0 ? '+' : ''}${money0(x.a)}</td><td class="r muted">${money0(b)}</td></tr>`; }).join('');
@@ -4046,8 +4112,10 @@ function safeCard(){
       <tr><th>Today</th><td class="r">${money0(D.start - R.now)}</td><td class="r${R.now ? ' good' : ' muted'}">${money0(R.now)}</td></tr>
       ${D.rows.map(r => `<tr><th>${safeDay(r.d)} payday${holdFor(dayAt(r.d), r.hold) ? `<small class="muted" style="display:block;font-weight:500">Holds money for ${holdFor(dayAt(r.d), r.hold)}</small>` : ''}</th><td class="r">${money0(r.keep)}</td><td class="r${r.more ? ' good' : ' muted'}">${money0(r.more)}${r.more ? ' more' : ''}</td></tr>`).join('')}</tbody></table>
     ${plannedHtml()}
-    <details class="lifehow"><summary>What’s counted</summary><p class="hint">Starts with ${money0(D.start)} in ${esc(D.acct.name)} and looks ${SAFE_DAYS} days ahead at paychecks, recurring bills, unpaid card charges, and about <b>${money0(D.every)}</b> a month of everyday spending${D.own ? ' (your number)' : ' (budget not yet spent or scheduled)'}. Planned spending comes out of that first and is held for its day. Each later row assumes you moved the amounts above it. A bill that isn’t in Recurring is treated as everyday spending, so add anything due on a set day.</p>
-      ${list ? `<table class="lifetbl safetbl"><thead><tr><th>Until the lowest day</th><th class="r">Amount</th><th class="r">Balance</th></tr></thead><tbody>${list}</tbody></table>` : ''}</details></div></div>`;
+    <details class="lifehow"><summary>What’s counted</summary><p class="hint">This is a forecast. It starts with the ${money0(D.start)} in ${esc(D.acct.name)} today and looks ${SAFE_DAYS} days ahead at:</p>
+      <ul class="hint"><li>Paychecks and recurring bills</li><li>Card charges you haven’t paid off yet</li><li>Everyday spending: about <b>${money0(D.every)}</b> a month${D.own ? ' (the number you entered)' : ' (from your budget)'}, with planned spending taken out of it first</li></ul>
+      <p class="hint">On days with both, bills are taken out before pay comes in, in case they clear first. Each payday in the table assumes you already moved the amounts above it. Add every bill due on a set day to Recurring, or it won’t be held for that day.</p>
+      ${list ? `<table class="lifetbl safetbl"><thead><tr><th>Up to your tightest day</th><th class="r">Amount</th><th class="r">Balance</th></tr></thead><tbody>${list}</tbody></table>` : ''}</details></div></div>`;
 }
 function plannedHtml(){
   const l = plannedList().map(p => ({p, d:p.rep ? plannedDates(p, addDays(TODAY, 14))[0] || p.d : p.d})).filter(x => x.p.rep || x.d >= TODAY).sort((a, b) => a.d < b.d ? -1 : 1);
@@ -4082,13 +4150,13 @@ function safeLine(){                   // one line for Overview
   if(LENS === 'shared') return '';
   const D = safeData(); if(!D || !D.ready) return '';
   const next = D.rows.find(r => r.more > 0);
-  return `<p class="hint" id="safeLine" style="font-size:13px;margin:0 0 8px">${D.R.now ? `<b class="good">${money0(D.R.now)}</b> is safe to move from ${esc(D.acct.name)} to savings.` : `<b>Keep it all in ${esc(D.acct.name)}</b> for now${next ? `; ${money0(next.more)} can move ${safeDay(next.d)}` : ''}.`} <a class="linkbtn" href="#recurring">Details</a></p>`;
+  return `<p class="hint" id="safeLine" style="font-size:13px;margin:0 0 8px">${D.R.now ? `<b class="good">${money0(D.R.now)}</b> is safe to move from ${esc(D.acct.name)} to savings.` : `<b>Don’t move anything from ${esc(D.acct.name)} yet.</b>${next ? ` Next chance: about ${money0(next.more)} after your ${safeDay(next.d)} payday.` : ''}`} <a class="linkbtn" href="#recurring">Details</a></p>`;
 }
 function editSafe(){
   const D = withLens(ui.curLens, safeData), st = S.settings.safe || {};
   openModal(`<h3>Safe to move to savings</h3>
     <label class="f"><span class="flabel">Account your bills come out of</span><select id="sfAcct">${D.from.map(a => `<option value="${esc(a.id)}"${a.id === D.acct.id ? ' selected' : ''}>${esc(a.name)}</option>`).join('')}</select></label>
-    <label class="f"><span class="flabel">Always keep at least</span><input type="text" inputmode="decimal" id="sfKeep" value="${fmtIn(D.keep) || '0'}"><small class="muted">A cushion for surprises. Checking never plans to go below this.</small></label>
+    <label class="f"><span class="flabel">Cushion to keep in checking</span><input type="text" inputmode="decimal" id="sfKeep" value="${fmtIn(D.keep) || '0'}"><small class="muted">Money you don’t want to dip into. The card never suggests a move that would take checking below this.</small></label>
     <label class="f"><span class="flabel">Everyday spending a month (optional)</span><input type="text" inputmode="decimal" id="sfEvery" value="${Number.isFinite(st.every) ? fmtIn(st.every) || '0' : ''}" placeholder="${fmtIn(Math.round(D.est / 100) * 100) || '0'}"><small class="muted">Groceries, gas, dining and so on, including anything you’ve planned, but not your recurring bills. Leave blank to use your budget.</small></label>
     <p class="status bad" id="sfErr"></p><div class="actions"><button class="btn" id="sfCancel">Cancel</button><button class="btn primary" id="sfSave">Save</button></div>`, () => {
     $('sfCancel').onclick = closeModal;
@@ -7247,6 +7315,272 @@ async function boot(){
   if(ensureCards()) render();
 }
 boot();
+function askAdapter(){
+  // a shared household is left out: only your own accounts, budget and bills are used
+  const mine = f => c => hhOn() ? withLens('mine', () => f(c)) : f(c);
+  const D = c => c / 100, cat = (c, k) => { const x = IDX.cat.get(k); return x ? c.name(x.income ? 'Income' : 'Category', x.name) : 'No category'; };
+  const type = a => a.cc ? 'Credit card' : isSavAcct(a) ? 'Savings account' : a.off ? 'Tracked account' : 'Account';
+  const isSavAcct = a => !a.cc && (!!a.goal || S.cats.some(c => c.sacct === a.id && isSavCat(c.id)) || S.groups.some(g => g.fund === a.id) || (!a.off && /\b(savings?|emergency)\b/i.test(a.name)));
+  const bills = () => S.scheds.filter(s => !hhOn() || !s.acct || IDX.acct.has(s.acct));   // never a bill from a shared account
+  const live = () => S.accounts.filter(a => !a.closed), spendCats = () => S.cats.filter(c => !c.income && !isSavCat(c.id));
+  const often = s => s.end && s.end === s.start ? 'once' : (n => s.unit === 'day' ? (n === 1 ? 'daily' : 'every ' + n + ' days') : n === 1 ? s.unit + 'ly' : 'every ' + n + ' ' + s.unit + 's')(+s.every || 1);
+  const hist = n => { const f = firstMonth(), out = []; for (let k = n; k >= 1; k--) { const m = addMonths(THIS_MONTH, -k); if (m > f || (m === f && S.tx.some(t => t.d <= m + '-05'))) { const a = agg(t => t.d.startsWith(m)); out.push({m, inc:a.inc, out:a.out}); } } return out; };
+  const avg = (l, k) => l.length ? l.reduce((t, x) => t + x[k], 0) / l.length : 0;
+  /* Month by month from today: what's expected in, what the budget spends, and where savings end up. "On budget" uses each
+     category's budget (or its scheduled bills when it has none). "Usual spending" uses the average of the last 6 full months. */
+  function forecast(n){
+    const SI = spendIndex(), H = hist(6), bal = balances(), usualOut = avg(H, 'out'), usualIn = avg(H, 'inc'), cur = agg(t => t.d.startsWith(THIS_MONTH));
+    const pool = live().filter(a => !a.off).reduce((t, a) => t + (bal.get(a.id) || 0), 0), sav = live().filter(isSavAcct), P = sav.map(a => goalProject(a, n));
+    const away = S.cats.filter(c => isSavCat(c.id) && c.sacct && (IDX.acct.get(c.sacct) || {}).off);          // savings that leave these accounts (investments)
+    const sched = m => { const by = new Map(); for (const s of bills()) { if (s.tr || s.a >= 0) continue; const k = occurrences(s, m + '-01', m + '-31').length; if (k) { const id = s.c && IDX.cat.has(s.c) ? s.c : ''; by.set(id, (by.get(id) || 0) - k * s.a * (id ? catShare(id) : 1)); } } return by; };
+    // the budget, or that month's scheduled bills when they come to more, unless the category already saves up for them
+    const need = (id, m, sc) => { const v = budgetFor(id, m), sets = saveUpBudget(id, m) !== null || (S.budgets[id] && S.budgets[id].ro) || fundGroupOfCat(id); return sets ? v : Math.max(v, sc.get(id) || 0); };
+    let a = pool, b = pool; const rows = [];
+    for (let k = 0; k < n; k++) {
+      const m = addMonths(THIS_MONTH, k), sc = sched(m), left = (plan, id) => k ? plan : Math.max(0, plan - (SI.get(id + '|' + m) || 0));
+      const plan = S.cats.filter(c => c.income).reduce((t, c) => t + budgetFor(c.id, m), 0) || usualIn, inc = k ? plan : Math.max(0, plan - cur.inc);
+      let out = sc.get('') || 0; for (const c of spendCats()) out += left(need(c.id, m, sc), c.id);
+      const inv = away.reduce((t, c) => t + left(budgetFor(c.id, m), c.id), 0), use = k ? usualOut : Math.max(0, usualOut - cur.out);
+      a += inc - out - inv; b += inc - use - inv;
+      rows.push({m, inc, out, sav:P.reduce((t, p) => t + p.out[k].bal, 0), a, b});
+    }
+    return {rows, pool, H, usualOut, usualIn, savers:sav.length, sav0:P.reduce((t, p) => t + p.bal0, 0), budgeted:S.cats.some(c => !c.income && budgetFor(c.id, THIS_MONTH)), planned:S.cats.some(c => c.income && budgetFor(c.id, addMonths(THIS_MONTH, 1)))};
+  }
+  return {
+    app: APP_NAME, key: 'ledger',
+    codes: 'Accounts, bills and unusual category names become “Account A” or “Bill B”. Plain ones like “Groceries” stay.',
+    rounds: 'Balances and forecasts to the nearest $50, bills and budgets to the nearest $5',
+    never: 'account and bank names, account numbers, single transactions, who you paid, notes, receipts, your employer, salary details, and anything from a shared household.',
+    rules: ['The forecast table is already worked out by the app from my budget, bills and balances. Read the answer from it.', 'If "all money" falls while savings rise, say so: it means the budget costs more than comes in.', 'This is for planning, not financial advice. Don\'t recommend specific investments or products.'],
+    names: mine(c => { live().forEach(a => c.name(type(a), a.name)); S.cats.forEach(x => cat(c, x.id)); bills().forEach(s => { if (!s.tr && s.p) c.name(s.a < 0 ? 'Bill' : 'Income', s.p); }); (S.plans || []).forEach(p => c.name('Bill', p.name)); }),
+    sections: [
+      {id:'forecast', label:'Forecast for the next 12 months', on:true, title:'Forecast by month (worked out by the app)', lines: mine(c => {
+        if (!S.tx.length && !bills().length) return [];
+        const F = forecast(13), u = v => c.usd(D(v), 50);
+        return [`Today: ${u(F.pool)} in total across my everyday and savings accounts, minus what's owed on cards.` + (F.savers ? ` Of that, savings accounts hold ${u(F.sav0)}.` : ' No account is set up as savings.'),
+          F.budgeted ? '"Budgeted spending" is my budget for each month, or the scheduled bills in a category when they come to more. Yearly bills I save up for are spread over the year.' : 'I have no budget amounts, so "budgeted spending" is only my scheduled bills and will be too low. Trust the usual spending column more.',
+          F.planned ? '' : F.H.length ? 'I have no planned income, so income is my average from recent months.' : 'I have no planned income or full past month, so income shows as $0.',
+          F.H.length ? `"Usual spending" is my average of ${u(F.usualOut)} a month over the last ${F.H.length} full month${F.H.length === 1 ? '' : 's'}. It can miss yearly bills that didn't fall in those months.` : 'There is no full past month yet to work out usual spending.',
+          '', 'End of month | Income | Budgeted spending | Savings accounts | All money, on budget' + (F.H.length ? ' | All money, usual spending' : ''),
+          ...F.rows.map((r, i) => `${monthLabel(r.m)}${i ? '' : ' (rest of the month)'} | ${u(r.inc)} | ${u(r.out)} | ${F.savers ? u(r.sav) : 'n/a'} | ${u(r.a)}${F.H.length ? ' | ' + u(r.b) : ''}`)]; })},
+      {id:'budget', label:'Budget by category', on:true, title:'Budget by category (monthly)', lines: mine(c => {
+        const SI = spendIndex(), n = Math.max(1, Math.min(3, hist(3).length)), u = v => c.usd(D(v), 5);
+        const rows = S.cats.filter(x => !x.hidden || SI.get(x.id + '|' + THIS_MONTH)).map(x => ({x, b:budgetFor(x.id, THIS_MONTH), s:SI.get(x.id + '|' + THIS_MONTH) || 0, a:avgSpend(x.id, THIS_MONTH, n, SI)})).filter(r => r.b || r.s || r.a);
+        const un = SI.get('_none|' + THIS_MONTH) || 0, kindOf = x => x.income ? 'income' : isSavCat(x.id) ? 'savings' : catBk(x);
+        return rows.length ? [`Category | Kind | Budget | This month so far | Average of the last ${n} month${n === 1 ? '' : 's'}`, ...rows.sort((p, q) => q.a - p.a).map(r => `${cat(c, r.x.id)} | ${kindOf(r.x)} | ${r.b ? u(r.b) : 'none'} | ${u(r.s)} | ${u(r.a)}`), un > 0 ? `No category | - | none | ${u(un)} | -` : ''] : []; })},
+      {id:'bills', label:'Recurring bills', title:'Recurring bills (largest per month first)', lines: mine(c => {
+        const u = v => c.usd(D(v), 5), l = bills().filter(s => !s.tr && s.a < 0 && !s.done && !s.paused && occurrences(s, TODAY, addDays(TODAY, 400)).length);
+        const rows = l.sort((p, q) => q.a * -perMonth(q) - p.a * -perMonth(p)).map(s => { const y = perMonth(s) < 0.9 || often(s) === 'once' ? firstPending(s) : ''; return `- ${c.name('Bill', s.p || 'Bill')} (${cat(c, s.c)}): ${u(-s.a)} ${often(s)}${y ? ', next in ' + monthLabel(y.slice(0, 7)) : ''}`; });
+        for (const p of S.plans || []) { const q = planLeft(p); if (q.n) rows.push(`- ${c.name('Bill', p.name)} (${cat(c, p.cat)}, pay over time): ${u(p.pay)} monthly, ${q.n} payment${q.n === 1 ? '' : 's'} left`); }
+        return rows; })},
+      {id:'history', label:'Last 12 months, in and out', title:'Past months', lines: mine(c => { const l = hist(12), u = v => c.usd(D(v), 50); return l.length ? ['Month | Income | Spending | Left over', ...l.map(x => `${monthLabel(x.m)} | ${u(x.inc)} | ${u(x.out)} | ${u(x.inc - x.out)}`)] : []; })},
+      {id:'accounts', label:'Balances and savings goals', title:'Balances and goals', lines: mine(c => {
+        const bal = balances(), u = v => c.usd(D(v), 50);
+        return live().map(a => { let t = `- ${c.name(type(a), a.name)}${a.cc ? '' : ' (' + type(a).toLowerCase() + ')'}: ${a.cc ? 'owe ' + u(-(bal.get(a.id) || 0)) : u(bal.get(a.id) || 0)}`;
+          if (a.goal && a.goal.amt) { const g = goalStatus(a); t += `. Goal ${u(a.goal.amt)}${a.goal.by ? ' by ' + monthLabel(a.goal.by) : ''}; at my planned amounts, reached ${g.plan ? (g.left <= 0 ? 'already' : monthLabel(g.plan)) : 'not within 20 years'}`; } return t; }); })},
+      {id:'safe', label:'Tightest day ahead', title:'Checking over the next 75 days', lines: mine(c => { const s = safeData(); if (!s || !s.ready) return []; const u = v => c.usd(D(v), 50); return [`Lowest forecast balance: ${u(s.R.low)}, around ${s.days[s.R.at] ? monthLabel(s.days[s.R.at].d.slice(0, 7)) : 'then'}, after bills, planned purchases and everyday spending. I like to keep at least ${u(s.keep)}. Extra I could use now: ${u(s.R.now)}.`]; })}
+    ],
+    examples: () => { const m = monthLabel(addMonths(THIS_MONTH, 6)); return [
+      {q:`What will my savings be in ${m} if I stick to my budget, with all my recurring and usual expenses?`, use:['forecast']},
+      {q:'Where am I going over budget, and what would be the easiest thing to cut?', use:['budget', 'history']},
+      {q:'Can I afford a $500 purchase this month without running short?', use:['forecast', 'safe', 'budget']},
+      {q:'Which recurring bills should I look at first to save money?', use:['bills', 'budget']},
+      {q:'How long until I have six months of expenses saved?', use:['forecast', 'accounts', 'budget']}
+    ]; }
+  };
+}
+/* ==== ASK AI: start ====
+   A question about your data, plus a short private summary, as text to paste into any AI chat.
+   The app never sends it. The summary is built from a fixed list of fields (never the raw data or a backup), so
+   anything not listed here stays out. Names are swapped for codes like "Bill A"; the key stays in this browser. */
+const AskAI = (() => {
+  const A = askAdapter(), LS = A.key + '-askai';
+  const E = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const reE = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const store = (() => { try { return Object.assign({words:'', key:[]}, JSON.parse(localStorage.getItem(LS) || '{}')); } catch(e) { return {words:'', key:[]}; } })();
+  const keep = () => { try { localStorage.setItem(LS, JSON.stringify(store)); } catch(e) {} };
+  const letters = n => { let s = ''; n++; while (n > 0) { n--; s = String.fromCharCode(65 + n % 26) + s; n = Math.floor(n / 26); } return s; };
+
+  /* ---- hiding details ---- */
+  const PATTERNS = [
+    [/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/gi, '[email]'],
+    [/\b(?:https?:\/\/|www\.)\S+/gi, '[link]'],
+    [/\b\d{3}-\d{2}-\d{4}\b/g, '[ID number]'],
+    [/(?:\+?1[-. ]?)?(?:\(\d{3}\) ?|\b\d{3}[-. ])\d{3}[-. ]\d{4}\b/g, '[phone]'],
+    [/\b\d{1,6} (?:[NSEW]\.? )?(?:[A-Z][\w'’]* ){1,3}(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Court|Ct|Boulevard|Blvd|Way|Circle|Cir|Place|Pl|Trail|Trl|Highway|Hwy|Parkway|Pkwy)\b\.?/g, '[address]'],
+    [/\b(?=[A-HJ-NPR-Z0-9]*\d)(?=[A-HJ-NPR-Z0-9]*[A-HJ-NPR-Z])[A-HJ-NPR-Z0-9]{17}\b/g, '[ID number]'],
+    [/\b\d(?:[ -]?\d){8,18}\b/g, m => /^(19|20)\d\d-\d\d-\d\d/.test(m) ? m : '[number]']
+  ];
+  const wordRe = w => new RegExp('(?<![\\p{L}\\p{N}])' + reE(w) + '(?![\\p{L}\\p{N}])', 'giu');
+  const hideWords = () => store.words.split(/[,\n]/).map(w => w.trim()).filter(w => w.length > 1).sort((a, b) => b.length - a.length);
+  function clean(s){
+    let t = String(s == null ? '' : s).replace(/\s+/g, ' ').trim();
+    for (const w of hideWords()) t = t.replace(wordRe(w), '[hidden]');
+    for (const [re, to] of PATTERNS) t = t.replace(re, to);
+    return t;
+  }
+  // everyday words that say nothing about who you are; a label made only of these is kept as it is
+  const PLAIN = new Set(('a an and the of for to in on at my our other misc general new old big small extra total home house household apartment rent mortgage hoa property tax taxes insurance car cars auto vehicle truck gas fuel parking repair repairs maintenance upkeep service '
+    + 'registration loan loans payment payments debt credit card cards interest fee fees bank banking checking savings saving emergency fund funds cash investing investments investment brokerage retirement ira roth hsa 401k pension bill bills utility utilities electric electricity power water sewer trash garbage '
+    + 'internet phone phones cell mobile wifi cable streaming subscription subscriptions grocery groceries food dining restaurant restaurants eating out takeout coffee snacks lunch dinner breakfast meals meal prep alcohol fun entertainment hobby hobbies game games gaming music movies books '
+    + 'travel vacation vacations trip trips flights hotel shopping clothes clothing gifts gift holiday holidays christmas birthday charity donations giving health healthcare medical medicine doctor dentist dental vision pharmacy prescriptions gym fitness exercise workout workouts run running walk walking lift lifting yoga '
+    + 'personal care beauty haircut kids child children childcare daycare school tuition education student study learning practice language reading pet pets vet dog cat income paycheck salary wages pay bonus refund side job work office commute transport transportation transit furniture appliances electronics '
+    + 'garden yard lawn supplies cleaning clean chore chores laundry dishes routine sleep free time wake up break wind down errands errand tidy shower nap hobby easy long short pace session practise stretch stretching bed morning evening afternoon weekend weekday friends family social date night life everyday spending needs wants uncategorized annual monthly weekly yearly quarterly plan planned main joint shared').split(' '));
+  const plain = s => { const w = String(s || '').toLowerCase().replace(/[^\p{L}\p{N} ]+/gu, ' ').trim().split(/\s+/); return !!w[0] && w.every(x => PLAIN.has(x)); };
+
+  /* ---- one summary being built ---- */
+  function context(opt){
+    const key = [], seen = new Map(), count = {};
+    const c = {
+      hide: opt.hide, round: opt.round, clean, plain, sections: opt.sections,
+      // a name as it should appear in the text: itself when it's an everyday label, otherwise a code
+      name(kind, real, id){
+        const r = String(real == null ? '' : real).trim();
+        if (!opt.hide) return clean(r) || kind;
+        const k = kind + '|' + (id || r.toLowerCase());
+        if (seen.has(k)) return seen.get(k);
+        let out = r;
+        if (!r || !plain(r)) { count[kind] = count[kind] || 0; out = kind + ' ' + letters(count[kind]++); if (r) key.push([out, r]); }
+        seen.set(k, out); return out;
+      },
+      // amounts in dollars; rounded to the nearest `step` when rounding is on
+      usd(v, step = 10){
+        v = +v || 0; const q = opt.round ? Math.round(v / step) * step : Math.round(v);
+        return (q < 0 ? '-' : '') + '$' + Math.abs(q).toLocaleString('en-US');
+      },
+      swap(text){       // your own names inside a question become the same codes
+        let t = text;
+        if (opt.hide) for (const [code, real] of key.slice().sort((a, b) => b[1].length - a[1].length)) if (real.length > 2) t = t.replace(wordRe(real), () => code);
+        return clean(t);
+      },
+      key
+    };
+    return c;
+  }
+  function build(q, opt){
+    const c = context(opt), out = [], on = [];
+    if (A.names) A.names(c);
+    for (const s of A.sections) {
+      if (!opt.sections.has(s.id)) continue;
+      let l = []; try { l = (s.lines(c) || []).filter(x => x != null && x !== ''); } catch(e) { console.error('Ask AI: ' + s.id, e); l = []; }
+      if (l.length) { on.push(s.id); out.push('', '## ' + (s.title || s.label), ...l); }
+    }
+    const now = new Date(), asked = q.trim(), question = c.swap(asked);
+    const text = [
+      'MY QUESTION', question || '(type your question here)', '',
+      'HOW TO ANSWER',
+      '- Start with a direct answer in one or two sentences, then the reasons, then what to do next.',
+      '- Use the numbers below. Where the app has already worked something out, use its figure instead of recalculating.',
+      '- Say which assumptions you make. If something you need is missing, tell me what it is instead of guessing.',
+      ...(A.rules || []).map(r => '- ' + r),
+      ...(c.key.length ? ['- Names are replaced with codes, like "' + c.key[0][0] + '". Use the codes exactly as written, and don\'t ask for the real names.'] : []),
+      ...(opt.round && A.rounds ? ['- Amounts are rounded for privacy, so totals may be slightly off.'] : []),
+      '', 'MY DATA (a summary from ' + A.app + ')',
+      'Now: ' + now.toLocaleDateString('en-US', {weekday:'long', month:'long', day:'numeric', year:'numeric'}) + ', ' + now.toLocaleTimeString('en-US', {hour:'numeric', minute:'2-digit'}),
+      ...out
+    ].join('\n');
+    return {text, on, key: c.key, changed: !!asked && question !== asked.replace(/\s+/g, ' ')};
+  }
+  // codes in an answer back to your own names
+  function decode(text, key){
+    const m = new Map((key || []).map(([code, real]) => [code, real])); if (!m.size) return text;
+    const alt = [...m.keys()].sort((a, b) => b.length - a.length).map(reE).join('|');
+    return text.replace(new RegExp('(?<![\\p{L}\\p{N}])(' + alt + ')(?![\\p{L}\\p{N}])', 'gu'), x => m.get(x) || x);
+  }
+  async function copy(txt, ta){
+    try { if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(txt); return true; } } catch(e) {}
+    try { ta.focus(); ta.select(); ta.setSelectionRange(0, txt.length); return document.execCommand('copy'); } catch(e) { return false; }
+  }
+
+  /* ---- the panel ---- */
+  const CHATS = [['Claude', 'https://claude.ai/new'], ['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/app']];
+  let dlg = null, hist = false, st = null, last = null;
+  const q1 = s => dlg.querySelector(s);
+  const defaults = () => new Set(A.sections.filter(s => s.on).map(s => s.id));
+  function say(t, bad){ const e = q1('#aqSay'); e.textContent = t; e.classList.toggle('bad', !!bad); }
+  function draw(){
+    last = build(st.q, st);
+    q1('#aqOut').value = last.text;
+    q1('#aqLen').textContent = last.text.length.toLocaleString('en-US') + ' characters';
+    const none = !last.on.length;
+    q1('#aqNone').hidden = !none;
+    q1('#aqNone').textContent = st.sections.size ? 'There’s nothing in the ticked sections yet, so the AI would only see your question.' : 'Nothing is ticked, so the AI would only see your question.';
+    q1('#aqSwap').hidden = !last.changed;
+    q1('#aqWhat').textContent = none ? 'no data' : A.sections.filter(s => last.on.includes(s.id)).map(s => s.label).join(', ');
+    dlg.querySelectorAll('[data-aqs]').forEach(b => b.checked = st.sections.has(b.dataset.aqs));
+    dlg.querySelectorAll('[data-aqe]').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.aqe === st.ex)));
+    const has = !!(last.key.length || store.key.length); q1('#aqBack').hidden = !has;
+  }
+  async function doCopy(){
+    if (!st.q.trim()) { say('Pick an example or type a question first.', true); q1('#aqQ').focus(); return false; }
+    if (last.key.length) { store.key = last.key; keep(); }
+    const ok = await copy(last.text, q1('#aqOut'));
+    say(ok ? 'Copied. Paste it into your AI chat.' : 'This browser blocked copying. Select the text above and copy it.', !ok);
+    return ok;
+  }
+  function open(){
+    if (dlg) return;
+    const ex = A.examples().filter(Boolean);
+    st = {q:'', ex:-1, sections:defaults(), hide:true, round:!!A.rounds};
+    dlg = document.createElement('dialog'); dlg.id = 'askAi'; dlg.setAttribute('aria-labelledby', 'aqT');
+    // every value below is a fixed label or goes through E(); data only ever goes in through .value and .textContent
+    dlg.innerHTML = `<div class="aqh"><h2 id="aqT">Ask AI about your data</h2><button type="button" class="aqx" id="aqX" aria-label="Close">✕</button></div>
+      <div class="aqb">
+        <p class="aqp">Pick a question or write your own, copy it, then paste it into any AI chat. The app adds a short summary with personal details left out. <b>It never sends anything itself.</b></p>
+        <div class="aql" id="aqEl">Try one of these</div>
+        <div class="aqe" role="group" aria-labelledby="aqEl">${ex.map((e, i) => `<button type="button" data-aqe="${i}" aria-pressed="false">${E(e.q)}</button>`).join('')}</div>
+        <label class="aql" for="aqQ">Your question</label>
+        <textarea id="aqQ" rows="3" placeholder="Tap an example, or type your own"></textarea>
+        <p class="aqn" id="aqSwap" hidden>Some details in your question were hidden. See the text below.</p>
+        <details class="aqd" id="aqOpt"><summary><b>What’s shared:</b> <span id="aqWhat"></span></summary>
+          <div class="aqs">${A.sections.map(s => `<label><input type="checkbox" data-aqs="${s.id}"><span>${E(s.label)}${s.hint ? `<small>${E(s.hint)}</small>` : ''}</span></label>`).join('')}</div>
+          <div class="aqs aqt">${A.codes ? `<label><input type="checkbox" id="aqHide" checked><span>Swap names for codes<small>${E(A.codes)}</small></span></label>` : ''}
+          ${A.rounds ? `<label><input type="checkbox" id="aqRound" checked><span>Round amounts<small>${E(A.rounds)}</small></span></label>` : ''}</div>
+          <label class="aql" for="aqW">Always hide these words</label>
+          <input type="text" id="aqW" autocomplete="off" placeholder="Names, employer, town… separated by commas">
+          <p class="aqm"><b>Never included:</b> ${E(A.never)}</p></details>
+        <div class="aqr"><label class="aql" for="aqOut">Exactly what gets copied</label><span class="aqm" id="aqLen"></span></div>
+        <textarea id="aqOut" rows="9" readonly></textarea>
+        <p class="aqn" id="aqNone" hidden></p>
+        <p class="aqm">Read it before you paste. The app can’t spot every personal detail you typed yourself, and the AI company can see what you paste.</p>
+        <details class="aqd" id="aqBack" hidden><summary><b>Got an answer?</b> Put the real names back in</summary>
+          <textarea id="aqIn" rows="4" aria-label="The AI’s answer" placeholder="Paste the AI’s answer here. It stays on this device."></textarea>
+          <div id="aqDec" class="aqdec" hidden></div></details>
+      </div>
+      <div class="aqf"><p id="aqSay" role="status" aria-live="polite"></p>
+        <button type="button" class="aqc" id="aqCopy">Copy</button>
+        <div class="aqo"><span>Copy and open</span>${CHATS.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener noreferrer" data-aqo>${n}</a>`).join('')}</div></div>`;
+    document.body.appendChild(dlg);
+    dlg.querySelectorAll('[data-aqe]').forEach(b => b.onclick = () => { const e = ex[+b.dataset.aqe]; st.ex = +b.dataset.aqe; st.q = e.q; st.sections = new Set(e.use); q1('#aqQ').value = e.q; say(''); draw(); });
+    q1('#aqQ').oninput = e => { st.q = e.target.value; st.ex = -1; say(''); draw(); };
+    dlg.querySelectorAll('[data-aqs]').forEach(b => b.onchange = () => { b.checked ? st.sections.add(b.dataset.aqs) : st.sections.delete(b.dataset.aqs); draw(); });
+    if (q1('#aqHide')) q1('#aqHide').onchange = e => { st.hide = e.target.checked; draw(); };
+    if (q1('#aqRound')) q1('#aqRound').onchange = e => { st.round = e.target.checked; draw(); };
+    q1('#aqW').value = store.words; q1('#aqW').oninput = e => { store.words = e.target.value; keep(); draw(); };
+    q1('#aqIn').oninput = e => { const o = q1('#aqDec'), v = e.target.value; o.hidden = !v.trim(); o.textContent = decode(v, last.key.concat(store.key.filter(k => !last.key.some(x => x[0] === k[0])))); };
+    q1('#aqCopy').onclick = doCopy;
+    dlg.querySelectorAll('[data-aqo]').forEach(a => a.onclick = e => { if (!st.q.trim()) { e.preventDefault(); doCopy(); return; } doCopy(); });
+    q1('#aqX').onclick = () => close();
+    dlg.addEventListener('cancel', e => { e.preventDefault(); close(); });
+    dlg.addEventListener('mousedown', e => { if (e.target === dlg) close(); });
+    dlg.addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Escape') { e.preventDefault(); close(); } });   // the app's own shortcuts stay quiet
+    if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
+    document.documentElement.classList.add('aqlock');
+    try { history.pushState({askAi:1}, ''); hist = true; } catch(e) { hist = false; }          // the phone's Back button closes the panel
+    draw(); q1('#aqX').focus({preventScroll:true}); q1('.aqb').scrollTop = 0;
+  }
+  function close(fromBack){
+    if (!dlg) return;
+    const d = dlg; dlg = null; document.documentElement.classList.remove('aqlock');
+    try { d.close(); } catch(e) {} d.remove();
+    if (hist && fromBack !== true) { hist = false; try { history.back(); } catch(e) {} }
+    hist = false;
+  }
+  window.addEventListener('popstate', () => { if (dlg) close(true); });
+  document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('[data-askai]'); if (b) { e.preventDefault(); open(); } });
+  return {open, close, build, decode, clean, plain, sections: A.sections, examples: A.examples};
+})();
+/* ==== ASK AI: end ==== */
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 
 **Budget and Planner: a private, single-file replacement for Monarch and Actual Budget**
 
-![Version](https://img.shields.io/badge/version-2026--12--19%20mk2-15803D)
+![Version](https://img.shields.io/badge/version-2026--12--26%20mk2-15803D)
 ![Single file](https://img.shields.io/badge/single%20file-HTML-0B3D2E)
 ![No account needed](https://img.shields.io/badge/no%20sign--up-required-334155)
 ![PageVault ready](https://img.shields.io/badge/PageVault-ready-2563eb)
@@ -62,6 +62,7 @@ It can bring in your history from **Actual Budget**, and export a file Actual ca
 | **Tax refund** | Estimates your federal and state refund (or what you'd owe) for this year and the next two. Each paycheck comes from Future pay, adding up what's withheld, and the tax you'd owe is worked out on the year's total. Enter your latest paystub's year-to-date totals, another job's pay, other income, deductions and credits to make it closer. It also suggests W-4 or W-4MN changes that would bring the refund near $0. You can type in new brackets, standard deductions, filing status or state when they change. |
 
 ### Also included
+- **Ask AI about your data.** Tap **Ask AI**, pick an example question or write your own (like "What will my savings be in June if I stick to my budget?" or "Can I afford a $500 purchase this month?"), and copy it with a short summary to paste into any AI chat. Account names, single transactions, who you paid and notes stay out; accounts and bills become codes like "Bill A"; and amounts are rounded. The month-by-month forecast is worked out by the app, so the AI reads it instead of doing the math. You see the exact text first, and the app never sends it anywhere. Paste the answer back to see your real names again.
 - **Import from Actual Budget**, and **export** a file Actual can import.
 - **Backup and restore** to a single JSON file.
 - **Day, Dark and Auto** themes. Works on phones, tablets and desktops.
@@ -200,7 +201,7 @@ PageVault watches this repository and installs new versions automatically (or wi
 
 ## Versioning
 
-Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-26_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
+Only the newest release is kept in the repo: `A_Better_Ledger_2026-12-26_mk2_by_SeanwithanAI.html`. Each new release replaces it, and `docs/index.html` (what the web link opens) is updated to match. Your data isn't stored in the file, so moving to a new release keeps it (if you use the downloaded file, open the new one the same way as before, in the same browser, and download a backup first to be safe).
 
 Releases are named with their date. The first release of a day is just the date; later releases that same day add `mk1`, `mk2`, `mk3`… (the count starts over each day). The version is also shown inside the app.
 
@@ -210,6 +211,8 @@ Every release so far, newest first. Older releases are listed for reference; onl
 
 | Version | Notes |
 |---|---|
+| **2026-12-26 mk2** | **Ask AI about your data.** A new **Ask AI** button turns a question and a short summary of your data into text for any AI chat, with example questions to start from. Account names, single transactions, who you paid and notes stay out; accounts and bills become codes like "Bill A"; and amounts are rounded. The month-by-month forecast is worked out by the app, so the AI reads it instead of doing the math. You choose what to share and see the exact text before you copy it. |
+| **2026-12-26 mk1** | **Clearer wording on Safe to move to savings.** The card now names your tightest day ahead, how much would be left after that day's bills, whether pay is still coming in that day, and when you can next move money. The minimum you keep is now called your cushion everywhere. The amounts are worked out the same way as before. |
 | **2026-12-26** | **See a whole day on the Recurring calendar.** Click a day to list everything on it, including items hidden behind "+1 more", with the day's totals. Pick an item in the list to edit it. |
 | **2026-12-24** | **Safe to move to savings.** Recurring now shows how much you can move out of checking today, how much has to stay for upcoming bills, and how much more you can move after each of your next paydays. It looks ahead at paychecks, recurring bills, unpaid card charges and everyday spending, and always keeps a minimum you choose. Add **planned spending** (gas every week, a dinner on Saturday) and the money is held until that day, using up its category's budget first; it never adds a transaction. Overview shows the short answer. **50/30/20 in Life plan.** "Does it fit your income?" now shows needs, wants and what's left to save as shares of take-home pay for each of the next 5 years, using the same percentages and categories as the Budget page. Housing and car limits join the same table once you plan a house or car, and the fine print is tucked under "How this is measured". |
 | **2026-12-22 mk2** | **Simpler example pay.** Future pay starts new setups with round example numbers and plain range and rating names. Pay settings you've saved are unchanged. |
